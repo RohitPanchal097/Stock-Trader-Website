@@ -1,8 +1,9 @@
 import React from 'react'
+import { Outlet } from 'react-router'
 
 const More = () => {
   return (
-    <div>More</div>
+    <Outlet />
   )
 }
 

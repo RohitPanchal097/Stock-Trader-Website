@@ -24,7 +24,7 @@ const router = createBrowserRouter([
         path: "/", element: <App/> ,
         children:[
             {
-                path: "/home",
+                path: "/",
                 element: <Home/>,
             },
             {
@@ -67,41 +67,41 @@ const router = createBrowserRouter([
                 children:
                 [
                     {
-                        path:"/disclaimer",
+                        path:"disclaimer",
                         element:<Disclaimer/>
                     },
                     {
-                        path:"/pricing",
+                        path:"pricing",
                         element:<Pricing/>,
 
                     },
                     {
-                        path:"/investor-charter",
+                        path:"investor-charter",
                         element:<InvestorCharter/>
                     },
                     {
-                        path:"/complaint-board",
+                        path:"complaint-board",
                         element:<ComplaintBoard/>,
                     },
                     {
-                        path:"/refund-policy",
+                        path:"refund-policy",
                         element:<RefundPolicy/>,
                     },
                     {
-                        path:"/terms-and-conditions",
+                        path:"terms-and-conditions",
                         element:<TermsAndConditions/>,
                     },
                     {
-                        path:"/privacy-policy",
+                        path:"privacy-policy",
                         element:<PrivacyPolicy/>,
                     },
                     {
-                        path:"/customer-grievance",
+                        path:"customer-grievances",
                         element:<CustomerGrievances/>,
 
                     },
                     {
-                        path:"/sebi-terms-and-conditions",
+                        path:"sebi-terms-and-conditions",
                         element:<SebiTerms/>
                     }
                 ]

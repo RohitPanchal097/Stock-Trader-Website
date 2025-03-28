@@ -15,36 +15,36 @@ function NavScrollExample() {
         <Navbar.Collapse id="basic-navbar-nav">
           {/* Center Section: Navigation Links */}
           <Nav className="mx-auto nav-links">
-            <Nav.Link href="#home" as={NavLink} to={"/home"} className="nav-links">
+            <Nav.Link href="#home" as={NavLink} to={"/"} className="nav-links">
               Home
             </Nav.Link>
-            <Nav.Link href="#home" as={NavLink} to={"/AboutUs"}  className="nav-links">
+            <Nav.Link href="#home" as={NavLink} to={"/about-us"}  className="nav-links">
               About Us
             </Nav.Link>
             <NavDropdown title="Services" id="services-dropdown">
-              <NavDropdown.Item href="#premiumchannel">Premium Channel</NavDropdown.Item>
-              <NavDropdown.Item href="#mcxcommodity">MCX Commodity</NavDropdown.Item>
-              <NavDropdown.Item href="#intradaywebinar">Intraday Lakhpati Webinar</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/services/premium-telegram-channel"}>Premium Channel</NavDropdown.Item>
+              <NavDropdown.Item  as={NavLink} to={"/services/mcx-commodity"}>MCX Commodity</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/services/intraday-lakhpati-webinar"}>Intraday Lakhpati Webinar</NavDropdown.Item>
             </NavDropdown>
-            <Nav.Link href="#home" className="nav-links">
+            <Nav.Link as={NavLink} to={"/research-reports"}className="nav-links">
               Research Reports
             </Nav.Link>
-            <Nav.Link href="#compliance" className="nav-links">
+            <Nav.Link as={NavLink} to={"/compliance"} className="nav-links">
               Compliance
             </Nav.Link>
-            <Nav.Link href="#contact" className="nav-links">
+            <Nav.Link as={NavLink} to={"/contact-us"} className="nav-links">
               Contact Us
             </Nav.Link>
             <NavDropdown title="More" id="more-dropdown">
-              <NavDropdown.Item href="#disclaimer">Disclaimer</NavDropdown.Item>
-              <NavDropdown.Item href="#refundpolicy">Refund Policy</NavDropdown.Item>
-              <NavDropdown.Item href="#termsandconditions">Terms And Conditions</NavDropdown.Item>
-              <NavDropdown.Item href="#privacy">Privacy Policy</NavDropdown.Item>
-              <NavDropdown.Item href="#customergrievances">Customer Grievances</NavDropdown.Item>
-              <NavDropdown.Item href="#sebiterms">Sebi Terms and Conditions</NavDropdown.Item>
-              <NavDropdown.Item href="#pricing">Pricing</NavDropdown.Item>
-              <NavDropdown.Item href="#investorcharter">Investor Chartor</NavDropdown.Item>
-              <NavDropdown.Item href="#complaintboard">Complaint Board</NavDropdown.Item>
+              <NavDropdown.Item  as={NavLink} to={"/more/disclaimer"}>Disclaimer</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/refund-policy"}>Refund Policy</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/terms-and-conditions"}>Terms And Conditions</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/privacy-policy"}>Privacy Policy</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/customer-grievances"}>Customer Grievances</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/sebi-terms-and-conditions"}>Sebi Terms and Conditions</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/pricing"}>Pricing</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/investor-charter"}>Investor Chartor</NavDropdown.Item>
+              <NavDropdown.Item as={NavLink} to={"/more/complaint-board"}>Complaint Board</NavDropdown.Item>
             </NavDropdown>
           </Nav>
           {/* Right Section: Buttons */}
