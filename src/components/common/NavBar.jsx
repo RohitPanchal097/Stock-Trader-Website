@@ -18,18 +18,17 @@ function NavScrollExample() {
             <Nav.Link href="#home" className="nav-links">
               Home
             </Nav.Link>
-            <NavDropdown title="About Us" className="nav-links" id="about-dropdown">
-              <NavDropdown.Item href="#our-team">Our Team</NavDropdown.Item>
-              <NavDropdown.Item href="#our-vision">Our Vision</NavDropdown.Item>
-            </NavDropdown>
+            <Nav.Link href="#home" className="nav-links">
+              About Us
+            </Nav.Link>
             <NavDropdown title="Services" id="services-dropdown">
-              <NavDropdown.Item href="#trading">Trading</NavDropdown.Item>
-              <NavDropdown.Item href="#investment">Investment</NavDropdown.Item>
+              <NavDropdown.Item href="#trading">Premium Channel</NavDropdown.Item>
+              <NavDropdown.Item href="#investment">MCX Commodity</NavDropdown.Item>
+              <NavDropdown.Item href="#investment">Intraday Lakhpati Webinar</NavDropdown.Item>
             </NavDropdown>
-            <NavDropdown title="Research Reports" id="research-dropdown">
-              <NavDropdown.Item href="#finance">Finance</NavDropdown.Item>
-              <NavDropdown.Item href="#market">Market</NavDropdown.Item>
-            </NavDropdown>
+            <Nav.Link href="#home" className="nav-links">
+              Research Reports
+            </Nav.Link>
             <Nav.Link href="#compliance" className="nav-links">
               Compliance
             </Nav.Link>
@@ -37,8 +36,10 @@ function NavScrollExample() {
               Contact Us
             </Nav.Link>
             <NavDropdown title="More" id="more-dropdown">
-              <NavDropdown.Item href="#option1">Option 1</NavDropdown.Item>
-              <NavDropdown.Item href="#option2">Option 2</NavDropdown.Item>
+              <NavDropdown.Item href="#option1">Disclaimer</NavDropdown.Item>
+              <NavDropdown.Item href="#option2">Pricing</NavDropdown.Item>
+              <NavDropdown.Item href="#option2">Investor Chartor</NavDropdown.Item>
+              <NavDropdown.Item href="#option2">Complaint Board</NavDropdown.Item>
             </NavDropdown>
           </Nav>
           {/* Right Section: Buttons */}
