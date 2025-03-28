@@ -1,5 +1,7 @@
 import { createBrowserRouter } from "react-router";
-
+import Home from "../pages/Home/Home";
+import App from "../App";
+import AboutUs from "../pages/AboutUs/AboutUs";
 const router = createBrowserRouter([
     { 
         path: "/", element: <App></App> ,
@@ -10,27 +12,30 @@ const router = createBrowserRouter([
             },
             {
                 path: "/about us",
-                element: <About></About>
+                element: <AboutUs></AboutUs>
             },
-            {
-                path: "/services",
-                element: <services></services>,
-                children: [
-                    {
-                        path:"/telegram",
-                        element:  <Telegram></Telegram>
-                    },
-                    {
-                        path:"/telegram",
-                        element:  <Telegram></Telegram>
-                    },
-                    {
-                        path:"/telegram",
-                        element:  <Telegram></Telegram>
-                    }
-                ]
+            // {
+            //     path: "/services",
+            //     element: <services></services>,
+            //     children: [
+            //         {
+            //             path:"/premium-telegram-channel",
+            //             element:  <Telegram></Telegram>
+            //         },
+            //         {
+            //             path:"/telegram",
+            //             element:  <Telegram></Telegram>
+            //         },
+            //         {
+            //             path:"/telegram",
+            //             element:  <Telegram></Telegram>
+            //         }
+            //     ]
 
-            }
+            // }
         ]
         
     }]);
+
+
+    export default router;
