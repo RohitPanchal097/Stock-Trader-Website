@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Navbar Styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: black;
+    color: white;
+  }
+  
+  .logo {
+    color: white !important;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Nav links styling */
+  .nav-links {
+    display: flex;
+    gap: 10px;
+    color: white !important;
+  }
+  
+  /* Right Section */
+  .right-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  /* Button Styles */
+  .sign-in {
+    background: rgba(58, 58, 58, 0.5) !important;
+    color: white !important;
+    border-radius: 15px;
+    border: none !important;
+  }
+  
+  .try-free {
+    background: #00ff00 !important;
+    color: black !important;
+    border: none !important;
+  }
+  
+  /* Dropdown on Hover (for desktop) */
+  @media (min-width: 992px) {
+    .navbar .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+  }
+  .navbar-nav{
+    --bs-nav-link-color: none !important;
+    --bs-nav-link-hover-color: none !important;
+    --bs-nav-link-active-color: none !important;
+  }
+  
+   .navbar-nav .nav-link.show {
+    color: white !important;
+  }
