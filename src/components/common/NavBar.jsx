@@ -22,9 +22,9 @@ function NavScrollExample() {
               About Us
             </Nav.Link>
             <NavDropdown title="Services" id="services-dropdown">
-              <NavDropdown.Item href="" as={NavLink} to={"/premium-telegram-channel"}>Premium Channel</NavDropdown.Item>
-              <NavDropdown.Item href="#investment">MCX Commodity</NavDropdown.Item>
-              <NavDropdown.Item href="#investment">Intraday Lakhpati Webinar</NavDropdown.Item>
+              <NavDropdown.Item href="#premiumchannel">Premium Channel</NavDropdown.Item>
+              <NavDropdown.Item href="#mcxcommodity">MCX Commodity</NavDropdown.Item>
+              <NavDropdown.Item href="#intradaywebinar">Intraday Lakhpati Webinar</NavDropdown.Item>
             </NavDropdown>
             <Nav.Link href="#home" className="nav-links">
               Research Reports
@@ -36,10 +36,15 @@ function NavScrollExample() {
               Contact Us
             </Nav.Link>
             <NavDropdown title="More" id="more-dropdown">
-              <NavDropdown.Item href="#option1">Disclaimer</NavDropdown.Item>
-              <NavDropdown.Item href="#option2">Pricing</NavDropdown.Item>
-              <NavDropdown.Item href="#option2">Investor Chartor</NavDropdown.Item>
-              <NavDropdown.Item href="#option2">Complaint Board</NavDropdown.Item>
+              <NavDropdown.Item href="#disclaimer">Disclaimer</NavDropdown.Item>
+              <NavDropdown.Item href="#refundpolicy">Refund Policy</NavDropdown.Item>
+              <NavDropdown.Item href="#termsandconditions">Terms And Conditions</NavDropdown.Item>
+              <NavDropdown.Item href="#privacy">Privacy Policy</NavDropdown.Item>
+              <NavDropdown.Item href="#customergrievances">Customer Grievances</NavDropdown.Item>
+              <NavDropdown.Item href="#sebiterms">Sebi Terms and Conditions</NavDropdown.Item>
+              <NavDropdown.Item href="#pricing">Pricing</NavDropdown.Item>
+              <NavDropdown.Item href="#investorcharter">Investor Chartor</NavDropdown.Item>
+              <NavDropdown.Item href="#complaintboard">Complaint Board</NavDropdown.Item>
             </NavDropdown>
           </Nav>
           {/* Right Section: Buttons */}
