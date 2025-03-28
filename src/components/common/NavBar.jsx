@@ -1,7 +1,7 @@
-import Button from 'react-bootstrap/Button';
-import Form from 'react-bootstrap/Form';
+
 import { Navbar,Nav, Container,Button as BootstrapButton,NavDropdown } from "react-bootstrap";
 import "./NavBar.css"
+import { NavLink } from "react-router";
 
 function NavScrollExample() {
   return (
@@ -15,14 +15,14 @@ function NavScrollExample() {
         <Navbar.Collapse id="basic-navbar-nav">
           {/* Center Section: Navigation Links */}
           <Nav className="mx-auto nav-links">
-            <Nav.Link href="#home" className="nav-links">
+            <Nav.Link href="#home" as={NavLink} to={"/home"} className="nav-links">
               Home
             </Nav.Link>
-            <Nav.Link href="#home" className="nav-links">
+            <Nav.Link href="#home" as={NavLink} to={"/AboutUs"}  className="nav-links">
               About Us
             </Nav.Link>
             <NavDropdown title="Services" id="services-dropdown">
-              <NavDropdown.Item href="#trading">Premium Channel</NavDropdown.Item>
+              <NavDropdown.Item href="" as={NavLink} to={"/premium-telegram-channel"}>Premium Channel</NavDropdown.Item>
               <NavDropdown.Item href="#investment">MCX Commodity</NavDropdown.Item>
               <NavDropdown.Item href="#investment">Intraday Lakhpati Webinar</NavDropdown.Item>
             </NavDropdown>
