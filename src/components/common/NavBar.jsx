@@ -11,7 +11,7 @@ function NavScrollExample() {
         <Navbar.Brand className="logo" href="#">
           DilSeTrader
         </Navbar.Brand>
-        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Toggle aria-controls="basic-navbar-nav" className="custom-toggler" />
         <Navbar.Collapse id="basic-navbar-nav">
           {/* Center Section: Navigation Links */}
           <Nav className="mx-auto nav-links">

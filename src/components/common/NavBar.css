@@ -62,3 +62,11 @@
    .navbar-nav .nav-link.show {
     color: white !important;
   }
+
+  .custom-toggler{
+    color: white !important;
+  }
+
+  .custom-toggler .navbar-toggler-icon {
+    filter: invert(1);
+  }
