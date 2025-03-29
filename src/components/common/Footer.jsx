@@ -1,82 +1,195 @@
-import { FaFacebookF, FaInstagram, FaTelegramPlane, FaYoutube } from "react-icons/fa";
+import {
+  FaTelegramPlane,
+  FaYoutube,
+  FaTwitter,
+  FaInstagram,
+  FaGooglePlay,
+  FaLinkedin,
+  FaWhatsapp,
+  FaEnvelope,
+  FaPhone,
+} from "react-icons/fa";
+
+import AppStoreImg from "../../assets/App-Store.png";
+import GoogleStoreImg from "../../assets/Google-Play.png";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-10 px-5">
+    <footer className="bg-black text-white py-10 px-5 cursor-default h-[100%] w-[100%]">
       <div className="max-w-7xl mx-auto p-4">
         {/* Top Section */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 ">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-14 ">
           {/* Social Media Section */}
-          <div>
-            <h4 className="text-base font-bold mb-3">Follow us on social media</h4>
-            <div className="flex space-x-3 gap-2">
-              <div className="p-2 border rounded-md hover:bg-green-700 shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
-                <FaFacebookF size={20} />
+          <div className="flex flex-col gap-2  flex-wrap ">
+            <h3 className="text-base font-bold mb-3 ">
+              Follow us on social media
+            </h3>
+            <div className="flex space-x-3 gap-2 cursor-pointer flex-wrap">
+              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+                <FaYoutube size={20} />
               </div>
-              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-green-700 shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
-                <FaInstagram size={20} />
-              </div>
-              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-green-700 shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaTelegramPlane size={20} />
               </div>
-              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-green-700 shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
-                <FaYoutube size={20} />
+              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+                <FaTwitter size={20} />
+              </div>
+              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+                <FaInstagram size={20} />
+              </div>
+              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+                <FaGooglePlay size={20} />
+              </div>
+              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+                <FaLinkedin size={20} />
+              </div>
+              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+                <FaWhatsapp size={20} />
+              </div>
+            </div>
+
+            {/* contact us contaier  */}
+            <div className="contactUs p-6 rounded-lg text-white max-w-xs my-4 flex flex-col gap-2 ">
+              <h3 className="text-lg font-bold mb-4">Contact Us</h3>
+              <div className="">
+                <div className="flex items-center space-x-2 gap-3 cursor-pointer hover:text-[#6aff41]">
+                  <FaEnvelope size={20} />
+                  <a
+                    href="mailto:support@dilsetrader.in"
+                    className=" text-white no-underline hover:text-green-500 "
+                  >
+                    support@dilsetrader.in
+                  </a>
+                </div>
+                {/* here  */}
+                <div className="flex flex-col items-start my-2">
+                  <span className="font-semibold my-2 text-[#777777]">
+                    WhatsApp Chat:
+                  </span>
+
+                  <div className="flex items-around space-x-2 gap-3 cursor-pointer hover:text-[#6aff41]">
+                    <FaWhatsapp size={20} />
+                    <div className="flex items-center space-x-2">
+                      <a
+                        href="https://wa.me/919997771334"
+                        className="text-white no-underline hover:text-green-500"
+                      >
+                        +91 9997771334
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                {/* here  */}
+                <div className="flex flex-col items-start my-2">
+                  <span className="font-semibold my-2 text-[#777777]">
+                    Enquiries
+                  </span>
+
+                  <div className="flex items-around space-x-2 gap-3 hover:text-[#6aff41]">
+                    <FaPhone size={20} />
+                    <div className="flex items-center space-x-2 cursor-pointer ">
+                      <a
+                        href="https://wa.me/919997771334"
+                        className="text-white no-underline hover:text-[#6aff41"
+                      >
+                        +91 9997771334
+                      </a>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
           {/* Links Section */}
-          <div>
-            <h3 className="font-bold mb-3 bg-pink-500">Trading</h3>
-            <ul className="space-y-2 text-gray-400">
-              <li>Stocks</li>
-              <li>Forex</li>
-              <li>Fixed Time</li>
-              <li>Quickler</li>
-              <li>Account</li>
-              <li>Free demo account</li>
-              <li>Islamic Account</li>
-              <li>Flex</li>
-              <li>Promotions</li>
+          <div className="flex flex-col gap-2 items-center ">
+            <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41]">
+              Quick Links
+            </h3>
+            <ul className="space-y-2 text-[#777777] cursor-pointer font-bold  mt-2">
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+               Home
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                About Us
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+               Services
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+               Research Reports
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Compliance
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Disclaimer
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Contact Us
+              </li>
+              
             </ul>
           </div>
 
-          <div>
-            <h3 className="font-bold mb-3 bg-pink-500">About</h3>
-            <ul className="space-y-2 text-gray-400">
-              <li>Social media</li>
-              <li>Assets</li>
-              <li>Contacts</li>
-              <li>News</li>
-              <li>Awards</li>
-              <li>Affiliate Program</li>
-              <li>Reviews</li>
-              <li>India</li>
+          <div className="flex flex-col gap-2  items-start justify-items-start">
+            <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41]">
+              Policies and Compliance
+            </h3>
+            <ul className="space-y-2 cursor-pointer font-bold text-[#777777]">
+             
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                SEBI Circular Link
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Refund Policy
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Privacy Policy
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Terms and Conditions
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Customer Grievancesm
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Compliance Audit
+              </li>
+              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                Report Link
+              </li>
             </ul>
           </div>
 
           {/* QR Code Section */}
-          <div>
-            <div className="bg-white p-2 rounded-md inline-block">
-              <img src="data:image/png;base64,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" alt="QR Code" />
+          <div className="flex flex-col gap-2 items-center  ">
+            <h3 className="text-xl font-bold mb-4">
+              Experience <span className="text-[#6aff41] ">Trading</span> On The
+              Go!
+            </h3>
+            <p className="text-sm mb-4 p-4 text-[#6aff41] font-bold ">
+              Get real-time market insights & trade with ease.
+            </p>
+            <div className="flex flex-col justify-around items-center gap-4">
+              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] h-[50] md:w-[90%] lg:w-[100%]">
+                <a href="">
+                  <img src={GoogleStoreImg} alt="Get it on Google Play"  />
+                </a>
+              </div>
+              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] h-[50] md:w-[90%] lg:w-[100%]">
+                <a href="" >
+                  <img src={AppStoreImg} alt="Download on the App Store"  />
+                </a>
+              </div>
             </div>
-            <p className="text-lg font-bold mt-2">Financial future in your hands</p>
-            <a href="#" className="text-green-400 hover:underline">
-              Download app now &gt;
-            </a>
           </div>
         </div>
 
         {/* Bottom Section */}
-        <div className="mt-10 text-center text-gray-400 text-sm">
-          <p>© 2014-2025 Olymptrade</p>
-          <p className="mt-2">
-            The Transactions offered by this Website can be executed only by fully competent adults...
-          </p>
-          <div className="flex justify-center space-x-5 mt-3">
-            <a href="#" className="hover:underline">Legal information</a>
-            <a href="#" className="hover:underline">Regulation</a>
-          </div>
+        <div className="mt-10 text-center text-sm text-[#777777]">
+          <p className=" font-bold text-lg mt-4">©2025 Dil Se Trader</p>
+          <p>All rights reserved</p>
         </div>
       </div>
     </footer>
