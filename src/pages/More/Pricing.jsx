@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import styles from "./Pricing.module.css";
 // Import your images from assets
 import basicImage from "/src/assets/IntradayLakhpati.webp"; // Add these images to your assets
@@ -30,6 +30,8 @@ const ServiceCard = ({ image, title, description, isRecommended }) => {
 };
 
 const Pricing = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
+
   const services = [
     {
       image: basicImage,
@@ -63,11 +65,32 @@ const Pricing = () => {
     },
   ];
 
+  // Function to handle scroll
+  const handleScroll = (e) => {
+    const container = e.target;
+    const scrollPosition = container.scrollLeft;
+    const cardWidth = container.offsetWidth;
+    const newIndex = Math.round(scrollPosition / cardWidth);
+    setActiveIndex(newIndex);
+  };
+
   return (
     <div className={styles.container}>
-      <div className={styles.cardsContainer}>
+      <div className={styles.cardsContainer} onScroll={handleScroll}>
         {services.map((service, index) => (
           <ServiceCard key={index} {...service} />
+        ))}
+      </div>
+
+      {/* Pagination Dots */}
+      <div className={styles.paginationDots}>
+        {services.map((_, index) => (
+          <span
+            key={index}
+            className={`${styles.dot} ${
+              index === activeIndex ? styles.activeDot : ""
+            }`}
+          />
         ))}
       </div>
     </div>

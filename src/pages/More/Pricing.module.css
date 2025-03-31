@@ -9,32 +9,61 @@
 
 .cardsContainer {
   display: flex;
-  gap: 2rem;
+  gap: 2.5rem;
   justify-content: center;
-  flex-wrap: wrap;
-  max-width: 1200px;
+  align-items: center;
+  max-width: 100%;
   margin: 0 auto;
+  padding: 2rem 0.5rem;
+  flex-wrap: nowrap;
 }
 
 .card {
   background: rgba(255, 255, 255, 0.05);
   border-radius: 20px;
   padding: 1rem;
-  width: 300px;
+  width: 260px;
+  min-width: 260px;
   position: relative;
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, scale 0.3s ease,
+    background 0.3s ease;
 }
 
-.card:hover {
-  transform: translateY(-10px);
+.card:nth-child(odd) {
+  transform: translateY(20px);
+}
+
+.card:nth-child(even) {
+  transform: translateY(-20px);
+}
+
+.card:nth-child(odd):hover {
+  transform: translateY(10px) scale(1.05);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(
+    45deg,
+    rgba(0, 255, 102, 0.1),
+    rgba(0, 204, 82, 0.1)
+  );
+  border: 1px solid rgba(0, 255, 102, 0.3);
+}
+
+.card:nth-child(even):hover {
+  transform: translateY(-30px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(
+    45deg,
+    rgba(0, 255, 102, 0.1),
+    rgba(0, 204, 82, 0.1)
+  );
+  border: 1px solid rgba(0, 255, 102, 0.3);
 }
 
 .serviceImage {
   width: 100%;
- 
+
   object-fit: contain;
   border-radius: 12px;
   margin-bottom: 1.5rem;
@@ -42,7 +71,7 @@
 
 .title {
   color: #fff;
-  font-size: 1.5rem;
+  font-size: 1.4rem;
   margin-bottom: 1rem;
   font-weight: 600;
 }
@@ -89,6 +118,11 @@
 }
 
 .recommended {
+  background: linear-gradient(
+    45deg,
+    rgba(0, 255, 102, 0.1),
+    rgba(0, 204, 82, 0.1)
+  );
   border: 1px solid rgba(0, 255, 102, 0.3);
   box-shadow: 0 10px 30px rgba(0, 255, 102, 0.1);
 }
@@ -115,14 +149,94 @@
   }
 }
 
+.paginationDots {
+  display: none; /* Hidden by default on desktop */
+  justify-content: center;
+  gap: 8px;
+  margin-top: 2rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.activeDot {
+  background: #00ff66;
+  transform: scale(1.2);
+}
+
 @media (max-width: 768px) {
+  .container {
+    padding: 2rem 1rem;
+    overflow: hidden;
+  }
+
   .cardsContainer {
-    flex-direction: column;
-    align-items: center;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 2rem 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    gap: 1.5rem;
+  }
+
+  .cardsContainer::-webkit-scrollbar {
+    display: none;
   }
 
   .card {
-    width: 100%;
-    max-width: 350px;
+    scroll-snap-align: center;
+    width: 300px;
+    min-width: 300px;
+    margin: 0 0.5rem;
+  }
+
+  .card:nth-child(odd),
+  .card:nth-child(even) {
+    transform: none;
+  }
+
+  .card:nth-child(odd):hover,
+  .card:nth-child(even):hover {
+    transform: scale(1.05);
+  }
+
+  .cardsContainer::after {
+    content: "";
+    min-width: 1rem;
+  }
+
+  .paginationDots {
+    display: flex; /* Show dots only on mobile */
+  }
+
+  .cardsContainer {
+    scroll-behavior: smooth; /* Smooth scrolling */
+  }
+
+  /* Ensure container accounts for pagination dots */
+  .container {
+    padding-bottom: 4rem;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cardsContainer {
+    gap: 1.5rem;
+  }
+
+  .card {
+    width: 240px;
+    min-width: 240px;
   }
 }
