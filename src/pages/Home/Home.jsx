@@ -6,12 +6,14 @@ import Pricing from "../More/Pricing";
 import Testimonials from "../../components/common/Testimonials";
 import TickerTape from "./TickerTape";
 import AppSection from "./AppSection";
+import MasterClassForm from "./MasterClassForm";
 
 const Home = () => {
   return (
     <div className="w-full mb-20">
       <HeroSection />
       <TickerTape />
+      <MasterClassForm />
       <AboutMentor />
       <Pricing />
       <Testimonials />

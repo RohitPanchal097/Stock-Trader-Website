@@ -1,5 +1,6 @@
 import React from "react";
 import styles from "./AppSection.module.css";
+import AppImage from "../../assets/appimage.webp";
 
 const AppSection = () => {
   return (
@@ -48,7 +49,7 @@ const AppSection = () => {
             {/* App image on the right */}
             <div className={styles.imageContent}>
               <img
-                src="/app-screenshot.png"
+                src={AppImage}
                 alt="Trading App"
                 className={styles.appImage}
               />

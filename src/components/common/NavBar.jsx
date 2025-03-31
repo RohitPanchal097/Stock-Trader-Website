@@ -127,7 +127,7 @@ function NavScrollExample() {
           </Nav>
           {/* Right Section: Buttons */}
           <div className="right-section">
-            <BootstrapButton className="try-free">
+            <BootstrapButton className="try-free" href= "https://t.me/dilsetrader7" target="_blank" rel="noopener noreferrer">
               Join Telegram
             </BootstrapButton>
           </div>

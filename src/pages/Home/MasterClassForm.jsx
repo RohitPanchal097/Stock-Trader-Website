@@ -1,24 +1,71 @@
-import React from 'react'
+import React from 'react';
+import styles from './MasterClassForm.module.css';
+import MasterClassImage from "../../assets/masterclassimage.webp";
 
 const MasterClassForm = () => {
   return (
-    <>
-    <div className='flex flex-col items-center justify-center'>
-      <h1 className='text-2xl font-bold'>MasterClass Form</h1>
-      <p className='text-sm'>Join our MasterClass to learn how to trade in the stock market.</p>
-      <form>
-        <input type="text" placeholder='Name' />
-        <input type="email" placeholder='Email' />
-        <input type="text" placeholder='Phone' />
-        <button type='submit'>Submit</button>
-      </form>
-      <div className='flex flex-col items-center justify-center'>
-        <p>Join our Telegram Group</p>
-        <a href="https://t.me/dilsetrader7" target="_blank"></a>
+    <div className={styles.container}>
+      <div className={styles.formSection}>
+        <div className={styles.formCard}>
+          <h1 className={styles.title}>MasterClass Registration</h1>
+          <p className={styles.subtitle}>Join our MasterClass to learn how to trade in the stock market.</p>
+          
+          <form className={styles.form}>
+            <div className={styles.inputGroup}>
+              <input 
+                type="text" 
+                placeholder='Name' 
+                className={styles.input}
+              />
+            </div>
+            
+            <div className={styles.inputGroup}>
+              <input 
+                type="email" 
+                placeholder='Email' 
+                className={styles.input}
+              />
+            </div>
+            
+            <div className={styles.inputGroup}>
+              <input 
+                type="text" 
+                placeholder='Phone Number' 
+                className={styles.input}
+              />
+            </div>
+            
+            <button 
+              type='submit'
+              className={styles.submitButton}
+            >
+              Register Now
+            </button>
+          </form>
+          
+          <div className={styles.telegramSection}>
+            <p className={styles.telegramText}>Join our Telegram Group</p>
+            <a 
+              href="https://t.me/dilsetrader7" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className={styles.telegramLink}
+            >
+              t.me/dilsetrader7
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div className={styles.imageSection}>
+        <img 
+          src={MasterClassImage} 
+          alt="Trading Masterclass" 
+          className={styles.marketingImage} 
+        />
       </div>
     </div>
-    </>
-  )
-}
+  );
+};
 
-export default MasterClassForm
+export default MasterClassForm;
