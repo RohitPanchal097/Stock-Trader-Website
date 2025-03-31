@@ -5,6 +5,7 @@ import AboutMentor from "../../components/common/AboutMentor";
 import Pricing from "../More/Pricing";
 import Testimonials from "../../components/common/Testimonials";
 import TickerTape from "./TickerTape";
+import AppSection from "./AppSection";
 
 const Home = () => {
   return (
@@ -14,6 +15,7 @@ const Home = () => {
       <AboutMentor />
       <Pricing />
       <Testimonials />
+      <AppSection />
     </div>
   );
 };
