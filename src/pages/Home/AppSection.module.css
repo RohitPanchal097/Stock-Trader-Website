@@ -1,0 +1,146 @@
+.appSection {
+  background-color: #000;
+  padding: 4rem 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.textContent {
+  color: #fff;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.description {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.downloadArea {
+  display: flex;
+  align-items: center;
+}
+
+.qrCode {
+  margin-right: 1rem;
+}
+
+.qrCode img {
+  width: 100px;
+  height: 100px;
+}
+
+.downloadBtn {
+  background: linear-gradient(45deg, #00ff66, #00cc52);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  align-items: center;
+}
+
+.downloadBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 255, 102, 0.3);
+}
+
+.btnShine {
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.8),
+    transparent
+  );
+  animation: btnShine 3s linear infinite;
+}
+
+@keyframes btnShine {
+  0% {
+    left: -150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+.arrow {
+  margin-left: 0.5rem;
+}
+
+.imageContent {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.appImage {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Media query for tablet and desktop */
+@media (min-width: 768px) {
+  .content {
+    flex-direction: row;
+  }
+  
+  .textContent {
+    width: 50%;
+    margin-bottom: 0;
+  }
+  
+  .imageContent {
+    width: 50%;
+    justify-content: flex-end;
+  }
+  
+  .appImage {
+    max-width: 350px;
+  }
+  
+  .heading {
+    font-size: 2.5rem;
+  }
+  
+  .downloadBtn {
+    width: auto;
+  }
+}
+
+/* For larger screens */
+@media (min-width: 1024px) {
+  .appImage {
+    max-width: 400px;
+  }
+}
