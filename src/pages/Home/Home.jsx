@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 import React from "react";
 import HeroSection from "./HeroSection";
 import AboutMentor from "../../components/common/AboutMentor";
@@ -14,19 +13,5 @@ const Home = () => {
     </div>
   );
 };
-=======
-import React from 'react'
-import HeroSection from './HeroSection'
-import Achievements from '../../components/common/Achievements'
-
-const Home = () => {
-  return (
-    <div>
-      <HeroSection />
-      {/* <Achievements /> */}
-    </div>
-  )
-}
->>>>>>> Stashed changes
 
 export default Home;
