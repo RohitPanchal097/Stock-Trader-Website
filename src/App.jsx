@@ -3,8 +3,8 @@ import Footer from "./components/common/Footer";
 import SocialLinks from "./pages/Home/SocialLinks";
 import { Outlet } from "react-router";
 import "./App.css";
-import HeroSection from "./pages/Home/HeroSection";
 import Achievements from "./components/common/Achievements"
+import Home from "./pages/home/Home";
 
 function App() {
   return (
@@ -13,12 +13,13 @@ function App() {
       {/* <HeroSection /> */}
       <div className="flex-fill">
         <Outlet />
-        <Achievements />
-        <SocialLinks />
+        {/* <Achievements />
+        <SocialLinks /> */}
+        {/* <Home /> */}
       </div>
       <Footer />
     </div>
   );
 }
 
-export default App;
+export default App; 

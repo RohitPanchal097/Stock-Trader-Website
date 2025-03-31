@@ -1,12 +1,28 @@
-
-import { Navbar,Nav, Container,Button as BootstrapButton,NavDropdown } from "react-bootstrap";
+import { Navbar, Nav, Container, Button as BootstrapButton } from "react-bootstrap";
 import "./NavBar.css"
 import { NavLink } from "react-router";
+import { useState, useEffect } from "react";
 
 function NavScrollExample() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const isScrolled = window.scrollY > 50;
+      if (isScrolled !== scrolled) {
+        setScrolled(isScrolled);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [scrolled]);
+
   return (
-    <Navbar expand="lg" className="navbar">
-      <Container className="d-flex align-items-center">
+    <Navbar expand="lg" className={`navbar ${scrolled ? 'scrolled' : ''}`} fixed="top">
+      <Container>
         {/* Left Section: Logo */}
         <Navbar.Brand className="logo" href="#">
           DilSeTrader
@@ -15,43 +31,41 @@ function NavScrollExample() {
         <Navbar.Collapse id="basic-navbar-nav">
           {/* Center Section: Navigation Links */}
           <Nav className="mx-auto nav-links">
-            <Nav.Link href="#home" as={NavLink} to={"/"} className="nav-links">
-              Home
-            </Nav.Link>
-            <Nav.Link href="#home" as={NavLink} to={"/about-us"}  className="nav-links">
-              About Us
-            </Nav.Link>
-            <NavDropdown title="Services" id="services-dropdown">
-              <NavDropdown.Item as={NavLink} to={"/services/premium-telegram-channel"}>Premium Channel</NavDropdown.Item>
-              <NavDropdown.Item  as={NavLink} to={"/services/mcx-commodity"}>MCX Commodity</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/services/intraday-lakhpati-webinar"}>Intraday Lakhpati Webinar</NavDropdown.Item>
-            </NavDropdown>
-            <Nav.Link as={NavLink} to={"/research-reports"}className="nav-links">
-              Research Reports
-            </Nav.Link>
-            <Nav.Link as={NavLink} to={"/compliance"} className="nav-links">
-              Compliance
-            </Nav.Link>
-            <Nav.Link as={NavLink} to={"/contact-us"} className="nav-links">
-              Contact Us
-            </Nav.Link>
-            <NavDropdown title="More" id="more-dropdown">
-              <NavDropdown.Item  as={NavLink} to={"/more/disclaimer"}>Disclaimer</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/refund-policy"}>Refund Policy</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/terms-and-conditions"}>Terms And Conditions</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/privacy-policy"}>Privacy Policy</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/customer-grievances"}>Customer Grievances</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/sebi-terms-and-conditions"}>Sebi Terms and Conditions</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/pricing"}>Pricing</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/investor-charter"}>Investor Chartor</NavDropdown.Item>
-              <NavDropdown.Item as={NavLink} to={"/more/complaint-board"}>Complaint Board</NavDropdown.Item>
-            </NavDropdown>
+            <Nav.Link as={NavLink} to="/">Home</Nav.Link>
+            <Nav.Link as={NavLink} to="/about-us">About Us</Nav.Link>
+            
+            {/* Services Dropdown */}
+            <div className="menu-item">
+              <span className="nav-link">Services</span>
+              <div className="submenu">
+                <NavLink to="/services/premium-telegram-channel" className="submenu-item">Premium Channel</NavLink>
+                <NavLink to="/services/mcx-commodity" className="submenu-item">MCX Commodity</NavLink>
+                <NavLink to="/services/intraday-lakhpati-webinar" className="submenu-item">Intraday Lakhpati Webinar</NavLink>
+              </div>
+            </div>
+
+            <Nav.Link as={NavLink} to="/research-reports">Research Reports</Nav.Link>
+            <Nav.Link as={NavLink} to="/compliance">Compliance</Nav.Link>
+            <Nav.Link as={NavLink} to="/contact-us">Contact Us</Nav.Link>
+            
+            {/* More Dropdown */}
+            <div className="menu-item">
+              <span className="nav-link">More</span>
+              <div className="submenu">
+                <NavLink to="/more/disclaimer" className="submenu-item">Disclaimer</NavLink>
+                <NavLink to="/more/refund-policy" className="submenu-item">Refund Policy</NavLink>
+                <NavLink to="/more/terms-and-conditions" className="submenu-item">Terms And Conditions</NavLink>
+                <NavLink to="/more/privacy-policy" className="submenu-item">Privacy Policy</NavLink>
+                <NavLink to="/more/customer-grievances" className="submenu-item">Customer Grievances</NavLink>
+                <NavLink to="/more/sebi-terms-and-conditions" className="submenu-item">Sebi Terms and Conditions</NavLink>
+                <NavLink to="/more/pricing" className="submenu-item">Pricing</NavLink>
+                <NavLink to="/more/investor-charter" className="submenu-item">Investor Charter</NavLink>
+                <NavLink to="/more/complaint-board" className="submenu-item">Complaint Board</NavLink>
+              </div>
+            </div>
           </Nav>
           {/* Right Section: Buttons */}
-          <div className="right-section d-flex align-items-center">
-            <div className="flag me-2">
-              {/* Insert flag content or an image/icon as needed */}
-            </div>
+          <div className="right-section">
             <BootstrapButton className="try-free">Join Telegram</BootstrapButton>
           </div>
         </Navbar.Collapse>
@@ -59,4 +73,5 @@ function NavScrollExample() {
     </Navbar>
   );
 }
+
 export default NavScrollExample;

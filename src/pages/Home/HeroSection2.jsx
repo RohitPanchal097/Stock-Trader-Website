@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default function HeroSection2() {
+ function HeroSection2() {
   return (
     <div>
         <div className="bg-gradient-to-r from-[#000000] to-[#0a0a0a] h-screen flex flex-col justify-center items-center text-white">
@@ -11,3 +11,5 @@ export default function HeroSection2() {
     </div>
   )
 }
+
+export default HeroSection2;
