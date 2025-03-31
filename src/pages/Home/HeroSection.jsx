@@ -44,10 +44,15 @@ const HeroSection = () => {
             </p>
 
             <div className={styles["hero-cta"]}>
-              <button className={styles["primary-btn"]}>
+              <a
+                href="https://dilsetrader.com/webinar/F3tp1hdirg"
+                className={styles["primary-btn"]}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <span className={styles["btn-text"]}>Start now for $0</span>
                 <span className={styles["btn-shine"]}></span>
-              </button>
+              </a>
 
               <a href="#learn-more" className={styles["secondary-btn"]}>
                 Learn more

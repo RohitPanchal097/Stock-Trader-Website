@@ -25,27 +25,27 @@ const Footer = () => {
               Follow us on social media
             </h3>
             <div className="flex gap-3 cursor-pointer flex-wrap">
-              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://www.youtube.com/@dilsetrader" target="blank" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 ">
                 <FaYoutube size={20} />
-              </div>
-              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              </a>
+              <a href="https://t.me/dilsetrader7" className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaTelegramPlane size={20} />
-              </div>
-              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              </a>
+              <a href="https://x.com/ChhabraGokul" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaTwitter size={20} />
-              </div>
-              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              </a>
+              <a href="https://www.instagram.com/dilsetrader.official/#" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaInstagram size={20} />
-              </div>
-              <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaGooglePlay size={20} />
-              </div>
-              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              </a>
+              <a href="https://www.linkedin.com/in/gokulchhabra/" className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaLinkedin size={20} />
-              </div>
-              <div className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              </a>
+              <a href="https://api.whatsapp.com/send/?phone=919997771334&text&type=phone_number&app_absent=0 vv" className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaWhatsapp size={20} />
-              </div>
+              </a>
             </div>
 
             {/* Contact Us Container */}
