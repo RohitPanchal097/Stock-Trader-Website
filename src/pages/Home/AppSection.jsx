@@ -10,19 +10,19 @@ const AppSection = () => {
             {/* Text content on the left */}
             <div className={styles.textContent}>
               <h2 className={styles.heading}>
-                Your financial future is in your hands
+              Elevate Your Trading Anytime, Anywhere!
               </h2>
               <p className={styles.description}>
-                Take control of your investments with our powerful trading
+              Stay ahead with real-time trade alerts, exclusive webinars, courses, and expert community support—all in one app! Download now for seamless trading updates and learning.
                 platform.
               </p>
               <div className={styles.downloadArea}>
-                <div className={styles.qrCode}>
+                {/* <div className={styles.qrCode}>
                   <img src="/qr-code.png" alt="QR Code" />
-                </div>
+                </div> */}
                 <div className={styles.downloadBtns}>
                   <a
-                    href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx&pli=1"
+                    href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

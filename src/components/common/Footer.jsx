@@ -12,6 +12,7 @@ import {
 
 import AppStoreImg from "../../assets/App-Store.png";
 import GoogleStoreImg from "../../assets/Google-Play.png";
+import './Footer.module.css';
 
 const Footer = () => {
   return (
@@ -25,25 +26,25 @@ const Footer = () => {
               Follow us on social media
             </h3>
             <div className="flex gap-3 cursor-pointer flex-wrap">
-              <a href="https://www.youtube.com/@dilsetrader" target="blank" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 ">
+              <a href="https://www.youtube.com/@dilsetrader" target="blank" className="p-2 border rounded-md  shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaYoutube size={20} />
               </a>
-              <a href="https://t.me/dilsetrader7" className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://t.me/dilsetrader7" className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaTelegramPlane size={20} />
               </a>
-              <a href="https://x.com/ChhabraGokul" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://x.com/ChhabraGokul" className="p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaTwitter size={20} />
               </a>
-              <a href="https://www.instagram.com/dilsetrader.official/#" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://www.instagram.com/dilsetrader.official/#" className="p-2 border rounded-md  shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaInstagram size={20} />
               </a>
-              <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" className="p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaGooglePlay size={20} />
               </a>
-              <a href="https://www.linkedin.com/in/gokulchhabra/" className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://www.linkedin.com/in/gokulchhabra/" className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaLinkedin size={20} />
               </a>
-              <a href="https://api.whatsapp.com/send/?phone=919997771334&text&type=phone_number&app_absent=0 vv" className="p-2 border rounded-md p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
+              <a href="https://api.whatsapp.com/send/?phone=919997771334&text&type=phone_number&app_absent=0 vv" className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
                 <FaWhatsapp size={20} />
               </a>
             </div>
@@ -175,7 +176,7 @@ const Footer = () => {
             </p>
             <div className="flex flex-col w-full gap-4">
               <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] md:w-[90%] lg:w-[100%]">
-                <a href="">
+                <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" target="_blank">
                   <img
                     src={GoogleStoreImg}
                     alt="Get it on Google Play"
@@ -184,7 +185,7 @@ const Footer = () => {
                 </a>
               </div>
               <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] md:w-[90%] lg:w-[100%]">
-                <a href="">
+                <a href="https://apps.apple.com/us/app/dil-se-trader/id6478790800" target="_blank">
                   <img
                     src={AppStoreImg}
                     alt="Download on the App Store"

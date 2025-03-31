@@ -35,32 +35,32 @@ const Pricing = () => {
   const services = [
     {
       image: basicImage,
-      title: "Starter Pack",
-      description: "Perfect for beginners starting their trading journey",
+      title: "INTRADAY LAKHPATI WEBINAR",
+      description: "5-STAR Trading Setup + Indicator",
       isRecommended: false,
     },
     {
       image: standardImage,
-      title: "Basic Trading",
-      description: "For traders learning the fundamentals",
+      title: "2025 TRADING MASTER BUNDLE",
+      description: "(With Buy/Sell Indicator)",
       isRecommended: false,
     },
     {
       image: proImage,
-      title: "Pro Trading",
-      description: "Advanced strategies for serious traders",
+      title: "PREMIUM TELEGRAM CHANNEL",
+      description: "DIL SE TRADER SEBI Registered",
       isRecommended: true,
     },
     {
       image: premiumImage,
-      title: "Premium Trading",
-      description: "Professional level trading with advanced features",
+      title: "MCX COMMODITY PREMIUM GROUP",
+      description: "DIL SE TRADER SEBI Registered",
       isRecommended: false,
     },
     {
       image: eliteImage,
-      title: "Elite Trading",
-      description: "Ultimate trading experience with exclusive features",
+      title: "ALGO TRADING VIP GROUP",
+      description: "DIL SE TRADER SEBI Registered",
       isRecommended: false,
     },
   ];
