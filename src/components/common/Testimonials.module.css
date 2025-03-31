@@ -1,0 +1,110 @@
+/* Testimonials Section Styling */
+.testimonialSection {
+  background-color: #000000;
+  padding: 60px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+/* Testimonial Card Styling */
+.testimonialCard {
+  background-color: #1e252e;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 280px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-5px);
+}
+
+.testimonialImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Swiper Customization */
+.testimonialSwiper {
+  padding: 20px 10px 50px;
+}
+
+/* Navigation Arrows */
+.testimonialSwiper :global(.swiper-button-next),
+.testimonialSwiper :global(.swiper-button-prev) {
+  color: #4ade80;
+  background-color: rgba(30, 37, 46, 0.7);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonialSwiper :global(.swiper-button-next:after),
+.testimonialSwiper :global(.swiper-button-prev:after) {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.testimonialSwiper :global(.swiper-button-next) {
+  right: 10px;
+}
+
+.testimonialSwiper :global(.swiper-button-prev) {
+  left: 10px;
+}
+
+/* Pagination Bullets */
+.testimonialSwiper :global(.swiper-pagination-bullet) {
+  width: 10px;
+  height: 10px;
+  background-color: #4ade80;
+  opacity: 0.5;
+}
+
+.testimonialSwiper :global(.swiper-pagination-bullet-active) {
+  opacity: 1;
+  background-color: #4ade80;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 1.75rem;
+  }
+  
+  .testimonialCard {
+    height: 240px;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonialSection {
+    padding: 40px 0;
+  }
+  
+  .sectionTitle {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+  
+  .testimonialCard {
+    height: 200px;
+  }
+}
