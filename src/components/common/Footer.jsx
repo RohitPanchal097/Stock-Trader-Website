@@ -15,16 +15,16 @@ import GoogleStoreImg from "../../assets/Google-Play.png";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-10 px-5 cursor-default h-[100%] w-[100%]">
+    <footer className="bg-black text-white py-10 px-5 cursor-default w-full">
       <div className="max-w-7xl mx-auto p-4">
         {/* Top Section */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-14 ">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-14">
           {/* Social Media Section */}
-          <div className="flex flex-col gap-2  flex-wrap ">
-            <h3 className="text-base font-bold mb-3 ">
+          <div className="flex flex-col gap-2 flex-wrap md:col-span-1">
+            <h3 className="text-base font-bold mb-3 text-left">
               Follow us on social media
             </h3>
-            <div className="flex space-x-3 gap-2 cursor-pointer flex-wrap">
+            <div className="flex gap-3 cursor-pointer flex-wrap">
               <div className="p-2 border rounded-md hover:bg-[#6aff41] shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300">
                 <FaYoutube size={20} />
               </div>
@@ -48,8 +48,8 @@ const Footer = () => {
               </div>
             </div>
 
-            {/* contact us contaier  */}
-            <div className="contactUs p-6 rounded-lg text-white max-w-xs my-4 flex flex-col gap-2 ">
+            {/* Contact Us Container */}
+            <div className="contactUs p-6 rounded-lg text-white w-full my-4 flex flex-col gap-2">
               <h3 className="text-lg font-bold mb-4">Contact Us</h3>
               <div className="">
                 <div className="flex items-center space-x-2 gap-3 cursor-pointer hover:text-[#6aff41]">
@@ -101,85 +101,95 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Links Section */}
-          <div className="flex flex-col gap-2 items-center ">
-            <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41]">
-              Quick Links
-            </h3>
-            <ul className="space-y-2 text-[#777777] cursor-pointer font-bold  mt-2">
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-               Home
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                About Us
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-               Services
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-               Research Reports
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Compliance
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Disclaimer
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Contact Us
-              </li>
-              
-            </ul>
-          </div>
+          {/* Links and Policies Section Container */}
+          <div className="grid grid-cols-2 gap-4 md:col-span-2">
+            {/* Links Section */}
+            <div className="flex flex-col gap-2">
+              <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41] text-left">
+                Quick Links
+              </h3>
+              <ul className="space-y-2 text-[#777777] cursor-pointer font-bold mt-2">
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Home
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  About Us
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Services
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Research Reports
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Compliance
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Disclaimer
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Contact Us
+                </li>
+              </ul>
+            </div>
 
-          <div className="flex flex-col gap-2  items-start justify-items-start">
-            <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41]">
-              Policies and Compliance
-            </h3>
-            <ul className="space-y-2 cursor-pointer font-bold text-[#777777]">
-             
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                SEBI Circular Link
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Refund Policy
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Privacy Policy
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Terms and Conditions
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Customer Grievancesm
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Compliance Audit
-              </li>
-              <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
-                Report Link
-              </li>
-            </ul>
+            {/* Policies Section */}
+            <div className="flex flex-col gap-2">
+              <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41] text-left">
+                Policies and Compliance
+              </h3>
+              <ul className="space-y-2 cursor-pointer font-bold text-[#777777]">
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  SEBI Circular Link
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Refund Policy
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Privacy Policy
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Terms and Conditions
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Customer Grievancesm
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Compliance Audit
+                </li>
+                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                  Report Link
+                </li>
+              </ul>
+            </div>
           </div>
 
           {/* QR Code Section */}
-          <div className="flex flex-col gap-2 items-center  ">
-            <h3 className="text-xl font-bold mb-4">
-              Experience <span className="text-[#6aff41] ">Trading</span> On The
+          <div className="flex flex-col gap-2 items-start md:items-center md:col-span-1">
+            <h3 className="text-xl font-bold mb-4 text-left md:text-center">
+              Experience <span className="text-[#6aff41]">Trading</span> On The
               Go!
             </h3>
-            <p className="text-sm mb-4 p-4 text-[#6aff41] font-bold ">
+            <p className="text-sm mb-4 p-4 text-[#6aff41] font-bold text-left md:text-center">
               Get real-time market insights & trade with ease.
             </p>
-            <div className="flex flex-col justify-around items-center gap-4">
-              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] h-[50] md:w-[90%] lg:w-[100%]">
+            <div className="flex flex-col w-full gap-4">
+              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] md:w-[90%] lg:w-[100%]">
                 <a href="">
-                  <img src={GoogleStoreImg} alt="Get it on Google Play"  />
+                  <img
+                    src={GoogleStoreImg}
+                    alt="Get it on Google Play"
+                    className="w-full h-auto"
+                  />
                 </a>
               </div>
-              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] h-[50] md:w-[90%] lg:w-[100%]">
-                <a href="" >
-                  <img src={AppStoreImg} alt="Download on the App Store"  />
+              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] md:w-[90%] lg:w-[100%]">
+                <a href="">
+                  <img
+                    src={AppStoreImg}
+                    alt="Download on the App Store"
+                    className="w-full h-auto"
+                  />
                 </a>
               </div>
             </div>
@@ -187,8 +197,8 @@ const Footer = () => {
         </div>
 
         {/* Bottom Section */}
-        <div className="mt-10 text-center text-sm text-[#777777]">
-          <p className=" font-bold text-lg mt-4">©2025 Dil Se Trader</p>
+        <div className="mt-10 text-left md:text-center text-sm text-[#777777]">
+          <p className="font-bold text-lg mt-4">©2025 Dil Se Trader</p>
           <p>All rights reserved</p>
         </div>
       </div>
