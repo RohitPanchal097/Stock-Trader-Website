@@ -48,16 +48,15 @@ const HeroSection = () => {
             <div className={styles["hero-cta"]}>
               <a
                 href="https://dilsetrader.com/webinar/F3tp1hdirg"
-<<<<<<< Updated upstream
                 className={styles["primary-btn"]}
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <span className={styles["btn-text"]}>Start now for $0</span>
+                <span className={styles["btn-text"]}>Start Your Journey</span>
                 <span className={styles["btn-shine"]}></span>
               </a>
 
-              <a href="#learn-more" className={styles["secondary-btn"]}>
+              {/* <a href="#learn-more" className={styles["secondary-btn"]}>
                 Learn more
                 <svg
                   width="16"
@@ -81,16 +80,7 @@ const HeroSection = () => {
                     strokeLinejoin="round"
                   />
                 </svg>
-=======
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <button className={styles["primary-btn"]}>
-                  <span className={styles["btn-text"]}>Start Your Journey</span>
-                  <span className={styles["btn-shine"]}></span>
-                </button>
->>>>>>> Stashed changes
-              </a>
+              </a> */}
             </div>
 
             {/* Stats Section */}
