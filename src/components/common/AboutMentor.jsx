@@ -17,13 +17,13 @@ const AboutMentor = () => {
           Gokul Chhabra, a SEBI-Registered Research Analyst, Angel Investor, and CEO of multi-million-dollar companies, is a recognized Social Entrepreneur by Godrej. With an MBA from MDI and a B.Com from Ramjas, he is a top-rated Financial Analyst at just 27. Having mentored over a million students, he empowers traders through his acclaimed “Zero to Hero Program” and advanced price action strategies. Join him on the journey to financial success!
           </p>
 
-          <div className={styles.heroCta}>
+          {/* <div className={styles.heroCta}>
             <button className={styles.primaryBtn}>
               <span className={styles.btnText}>Learn more</span>
               <span className={styles.btnShine}></span>
             </button>
             <button className={styles.secondaryBtn}>Read testimonials</button>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

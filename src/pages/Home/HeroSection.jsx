@@ -31,21 +31,24 @@ const HeroSection = () => {
           {/* Text Content */}
           <div className={styles["hero-text"]}>
             <h1 className={styles["glitch-text"]}>
-              <span className={styles["glitch-text-line"]}>
-                Build confidence
-              </span>
-              <span className={styles["glitch-text-line"]}>with every</span>
-              <span className={styles["glitch-text-line"]}>single trade</span>
+              <span className={styles["glitch-text-line"]}>Let's Dream</span>
+              <span className={styles["glitch-text-line"]}> Big with</span>
+              <span className={styles["glitch-text-line"]}> Gokul Chhabra</span>
             </h1>
 
             <p className={styles["hero-subtitle"]}>
-              Take control of your financial future with our cutting-edge
-              trading platform
+              Gokul Chhabra aims to revolutionize stock research with
+              tech-assisted analysis for retail investors, building India’s
+              largest research ecosystem.
+              <br />
+              "We are registered with SEBI as Research Analyst under SEBI
+              (Research Analysts) Regulations, 2014."
             </p>
 
             <div className={styles["hero-cta"]}>
               <a
                 href="https://dilsetrader.com/webinar/F3tp1hdirg"
+<<<<<<< Updated upstream
                 className={styles["primary-btn"]}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -78,22 +81,35 @@ const HeroSection = () => {
                     strokeLinejoin="round"
                   />
                 </svg>
+=======
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <button className={styles["primary-btn"]}>
+                  <span className={styles["btn-text"]}>Start Your Journey</span>
+                  <span className={styles["btn-shine"]}></span>
+                </button>
+>>>>>>> Stashed changes
               </a>
             </div>
 
             {/* Stats Section */}
             <div className={styles["hero-stats"]}>
               <div className={styles["stat-item"]}>
-                <span className={styles["stat-number"]}>10K+</span>
-                <span className={styles["stat-label"]}>Active Traders</span>
+                <span className={styles["stat-number"]}>5,000+</span>
+                <span className={styles["stat-label"]}>Trading Individuals Coached</span>
               </div>
               <div className={styles["stat-item"]}>
-                <span className={styles["stat-number"]}>$2M+</span>
-                <span className={styles["stat-label"]}>Daily Volume</span>
+                <span className={styles["stat-number"]}>12,000+</span>
+                <span className={styles["stat-label"]}>Master Class Conducted</span>
               </div>
               <div className={styles["stat-item"]}>
-                <span className={styles["stat-number"]}>24/7</span>
-                <span className={styles["stat-label"]}>Support</span>
+                <span className={styles["stat-number"]}>77.7K+</span>
+                <span className={styles["stat-label"]}>YouTube Subscribers</span>
+              </div>
+              <div className={styles["stat-item"]}>
+                <span className={styles["stat-number"]}>1M+</span>
+                <span className={styles["stat-label"]}>Instagram Followers</span>
               </div>
             </div>
           </div>
