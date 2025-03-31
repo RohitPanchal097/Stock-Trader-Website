@@ -1,0 +1,153 @@
+/* StatsBanner.module.css */
+.statsBanner {
+  display: flex;
+  justify-content: space-between;
+  background-color: #000000;
+  color: white;
+  padding: 20px;
+  width: 100%;
+}
+
+.statsItem {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  padding: 0 10px;
+  position: relative;
+}
+
+.iconWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 50px;
+}
+
+.icon {
+  position: absolute;
+  top: -12px;
+  left: 80px;
+  width: 48px;
+  height: 48px;
+  stroke: #81fa8b;
+  stroke-width: 1.5;
+  fill: rgba(70, 243, 70, 0.096);
+  filter: drop-shadow(0 0 8px rgba(54, 248, 54, 0.8));
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.iconsq {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  width: 48px;
+  height: 48px;
+  stroke: #81fa8b;
+  stroke-width: 1.5;
+  fill: rgba(70, 243, 70, 0.096);
+  filter: drop-shadow(0 0 8px rgba(54, 248, 54, 0.8));
+  opacity: 0.7;
+  z-index: 0;
+}
+
+.statsNumber {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.statsText {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 5px 0 0;
+}
+
+.blueText {
+  color: #21f356;
+}
+
+@media (max-width: 768px) {
+  .statsBanner {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+  
+  .statsItem {
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+    padding: 0;
+  }
+  
+  .statsItem:last-child {
+    margin-bottom: 0;
+  }
+  
+  .iconWrapper {
+    justify-content: center;
+    height: 60px;
+  }
+  
+  .icon {
+    position: absolute;
+    top: -12px;
+    left: calc(50% + 45px);
+    transform: translateX(-50%);
+    right: auto;
+  }
+  
+  .iconsq {
+    position: absolute;
+    top: -12px;
+    left: calc(50% + 30px);
+    transform: translateX(-50%);
+  }
+  
+  .statsNumber {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 32px;
+  }
+  
+  .statsText {
+    max-width: 300px;
+    margin: 5px auto 0;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsBanner {
+    padding: 20px 15px;
+  }
+  
+  .statsItem {
+    margin-bottom: 30px;
+  }
+  
+  .statsNumber {
+    font-size: 28px;
+  }
+  
+  .iconWrapper {
+    height: 50px;
+  }
+  
+  .icon {
+    width: 40px;
+    height: 40px;
+    top: -10px;
+    left: calc(50% + 30px);
+  }
+  
+  .iconsq {
+    width: 40px;
+    height: 40px;
+    top: -10px;
+    left: calc(50% + 20px);
+  }
+}
