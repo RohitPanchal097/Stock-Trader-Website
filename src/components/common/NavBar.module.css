@@ -24,18 +24,18 @@
 
 .navLinks {
   display: flex;
-  gap: 10px;
+  gap: 5px;
   color: white !important;
   background-color: rgba(136, 135, 135, 0.17);
   padding: 4px 6px;
   border-radius: 25px;
-  margin: 0 20px;
+  margin: 0 15px 0 30px;
 }
 
 .rightSection {
   width: auto !important;
   flex: 0 0 auto !important;
-  margin-left: auto !important;
+  margin-left: 20px !important;
   display: flex !important;
   align-items: center !important;
 }
@@ -99,8 +99,8 @@
 }
 
 .navLinks .navLink {
-  color: #ffffff !important;
-  margin: 0 0.5rem;
+  color: #bebebe !important;
+  margin: 0 0.3rem;
   position: relative;
   transition: color 0.3s ease;
 }

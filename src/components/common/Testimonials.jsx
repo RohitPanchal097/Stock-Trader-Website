@@ -12,10 +12,11 @@ import styles from './Testimonials.module.css'; // Import CSS module
 const Testimonials = () => {
   // Array of image paths for the testimonial cards
   const testimonialImages = [
-    '/src/assets/testimonial1.png',
-    '/src/assets/testimonial2.png',
-    '/src/assets/testimonial1.png',
-    '/src/assets/testimonial2.png',
+    '/src/assets/Testimonial1.png',
+    '/src/assets/Testimonial2.png',
+    '/src/assets/Testimonial3.png',
+    '/src/assets/Testimonial4.png',
+    '/src/assets/Testimonial5.png',
   ];
 
   return (
