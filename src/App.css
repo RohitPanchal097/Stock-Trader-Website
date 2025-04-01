@@ -5,23 +5,3 @@
   padding: 0;
   box-sizing: border-box;
 }
-/* html, body {
-    height: 100%;
-    margin: 0;
-  }
-  
-  .d-flex {
-    display: flex;
-  }
-  
-  .flex-column {
-    flex-direction: column;
-  }
-  
-  .flex-fill {
-    flex: 1;
-  }
-  
-  .min-vh-100 {
-    min-height: 100vh;
-  } */
