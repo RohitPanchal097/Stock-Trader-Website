@@ -1,9 +1,9 @@
 import React from 'react'
 
-const Mission&Vision = () => {
+const MissionAndVision = () => {
   return (
     <div>Mission&Vision</div>
   )
 }
 
-export default Mission&Vision
+export default MissionAndVision;
