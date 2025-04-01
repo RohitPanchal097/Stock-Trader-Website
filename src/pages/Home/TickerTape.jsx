@@ -1,18 +1,17 @@
 import { useEffect, useRef } from "react";
 
-const TradingViewTicker = () => {
+const TickerTape = () => {
   const containerRef = useRef(null);
 
   useEffect(() => {
-    // Clean up any existing widgets first
-    const existingWidget = document.querySelector('.tradingview-widget-container');
-    if (existingWidget) {
-      existingWidget.remove();
-    }
-
+    // Ensure there's a container to append the widget
     const container = containerRef.current;
     if (!container) return;
 
+    // Clean up the previous widget if it exists
+    container.innerHTML = ''; // Clear any previous widget inside the container
+
+    // Configuration for the widget
     const widgetConfig = {
       "symbols": [
         { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500 Index" },
@@ -30,33 +29,36 @@ const TradingViewTicker = () => {
       "width": "100%"
     };
 
+    // Create a script element for the widget
     const script = document.createElement('script');
     script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js';
     script.type = 'text/javascript';
     script.async = true;
-    script.innerHTML = JSON.stringify(widgetConfig);
+    script.textContent = JSON.stringify(widgetConfig);
 
+    // Create a container for the widget
     const widgetContainer = document.createElement('div');
     widgetContainer.className = 'tradingview-widget-container';
-    
+
+    // Create the widget itself
     const widget = document.createElement('div');
     widget.className = 'tradingview-widget-container__widget';
-    
+
+    // Append the widget and script to the container
     widgetContainer.appendChild(widget);
     widgetContainer.appendChild(script);
+
+    // Append the widget container to the referenced container
     container.appendChild(widgetContainer);
 
+    // Cleanup the widget on unmount
     return () => {
-      if (container && container.firstChild) {
-        container.removeChild(container.firstChild);
-      }
+      container.innerHTML = ''; // Clear the widget container when the component is removed
     };
-  }, []);
+  }, []); // Empty array means the effect runs only once, on mount
 
   return (
-    <div className="tradingview-widget-container" ref={containerRef}>
-      <div className="tradingview-widget-container__widget"></div>
-    </div>
+    <div ref={containerRef} className="tradingview-widget-container"></div>
   );
 };
 
