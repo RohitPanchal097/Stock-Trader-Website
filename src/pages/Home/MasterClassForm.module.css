@@ -137,7 +137,7 @@
 @media (max-width: 768px) {
   .container {
     flex-direction: column;
-    padding: 1rem 5%;
+    padding: 2rem 5%;
     gap: 0;
   }
   
@@ -159,11 +159,15 @@
     max-height: 300px;
     margin-left: 0;
   }
+  
+  .formCard {
+    margin-bottom: 2rem;
+  }
 }
 
 @media (max-width: 480px) {
   .container {
-    padding: 1rem 10%;
+    padding: 2rem 10%;
     gap: 15px;
   }
 
