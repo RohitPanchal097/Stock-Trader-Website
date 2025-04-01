@@ -1,39 +1,59 @@
 import { useEffect, useRef } from "react";
 
-const TickerTape = () => {
+const TradingViewTicker = () => {
   const containerRef = useRef(null);
 
   useEffect(() => {
-    if (!containerRef.current) return;
+    // Clean up any existing widgets first
+    const existingWidget = document.querySelector('.tradingview-widget-container');
+    if (existingWidget) {
+      existingWidget.remove();
+    }
 
-    const script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src = "https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js";
-    script.async = true;
-    script.innerHTML = JSON.stringify({
-      symbols: [
-        { proName: "FOREXCOM:SPXUSD", title: "S&P 500 Index" },
-        { proName: "FOREXCOM:NSXUSD", title: "US 100 Cash CFD" },
-        { proName: "FX_IDC:EURUSD", title: "EUR to USD" },
-        { proName: "BITSTAMP:BTCUSD", title: "Bitcoin" },
-        { proName: "BITSTAMP:ETHUSD", title: "Ethereum" },
+    const container = containerRef.current;
+    if (!container) return;
+
+    const widgetConfig = {
+      "symbols": [
+        { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500 Index" },
+        { "proName": "FOREXCOM:NSXUSD", "title": "US 100 Cash CFD" },
+        { "proName": "FX_IDC:EURUSD", "title": "EUR to USD" },
+        { "proName": "BITSTAMP:BTCUSD", "title": "Bitcoin" },
+        { "proName": "BITSTAMP:ETHUSD", "title": "Ethereum" }
       ],
-      showSymbolLogo: true,
-      isTransparent: false,
-      displayMode: "adaptive",
-      colorTheme: "dark",
-      locale: "en",
-    });
+      "showSymbolLogo": true,
+      "colorTheme": "dark",
+      "isTransparent": false,
+      "displayMode": "regular",
+      "locale": "en",
+      "height": "44",
+      "width": "100%"
+    };
 
-    containerRef.current.appendChild(script);
+    const script = document.createElement('script');
+    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js';
+    script.type = 'text/javascript';
+    script.async = true;
+    script.innerHTML = JSON.stringify(widgetConfig);
+
+    const widgetContainer = document.createElement('div');
+    widgetContainer.className = 'tradingview-widget-container';
+    
+    const widget = document.createElement('div');
+    widget.className = 'tradingview-widget-container__widget';
+    
+    widgetContainer.appendChild(widget);
+    widgetContainer.appendChild(script);
+    container.appendChild(widgetContainer);
+
+    return () => {
+      if (container && container.firstChild) {
+        container.removeChild(container.firstChild);
+      }
+    };
   }, []);
 
-  return (
-    <div className="tradingview-widget-container" ref={containerRef}>
-      <div className="tradingview-widget-container__widget"></div>
-      
-    </div>
-  );
+  return <div ref={containerRef} style={{ height: "44px", overflow: "hidden" }} />;
 };
 
-export default TickerTape;
+export default TradingViewTicker;

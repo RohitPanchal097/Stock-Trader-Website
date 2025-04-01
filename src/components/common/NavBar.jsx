@@ -4,7 +4,7 @@ import {
   Container,
   Button as BootstrapButton,
 } from "react-bootstrap";
-import "./NavBar.css";
+import styles from "./NavBar.module.css";
 import { NavLink } from "react-router";
 import { useState, useEffect } from "react";
 
@@ -28,106 +28,106 @@ function NavScrollExample() {
   return (
     <Navbar
       expand="lg"
-      className={`navbar ${scrolled ? "scrolled" : ""}`}
+      className={`${styles.navbar} ${scrolled ? styles.scrolled : ""}`}
       fixed="top"
     >
-      <Container className="h-20">
+      <Container className={styles.container}>
         {/* Left Section: Logo */}
-        <Navbar.Brand className="logo" href="#">
+        <Navbar.Brand className={styles.logo} href="#">
           DilSeTrader
         </Navbar.Brand>
         <Navbar.Toggle
           aria-controls="basic-navbar-nav"
-          className="custom-toggler"
+          className={styles.customToggler}
         />
         <Navbar.Collapse id="basic-navbar-nav">
           {/* Center Section: Navigation Links */}
-          <Nav className="mx-auto nav-links">
-            <Nav.Link as={NavLink} to="/">
+          <Nav className={`mx-auto ${styles.navLinks}`}>
+            <Nav.Link as={NavLink} to="/" className={styles.navLink}>
               Home
             </Nav.Link>
-            <Nav.Link as={NavLink} to="/about-us">
+            <Nav.Link as={NavLink} to="/about-us" className={styles.navLink}>
               About Us
             </Nav.Link>
 
             {/* Services Dropdown */}
-            <div className="menu-item">
-              <span className="nav-link">Services</span>
-              <div className="submenu">
+            <div className={styles.menuItem}>
+              <span className={styles.navLink}>Services</span>
+              <div className={styles.submenu}>
                 <NavLink
                   to="/services/premium-telegram-channel"
-                  className="submenu-item"
+                  className={styles.submenuItem}
                 >
                   Premium Channel
                 </NavLink>
-                <NavLink to="/services/mcx-commodity" className="submenu-item">
+                <NavLink to="/services/mcx-commodity" className={styles.submenuItem}>
                   MCX Commodity
                 </NavLink>
                 <NavLink
                   to="/services/intraday-lakhpati-webinar"
-                  className="submenu-item"
+                  className={styles.submenuItem}
                 >
                   Intraday Lakhpati Webinar
                 </NavLink>
               </div>
             </div>
 
-            <Nav.Link as={NavLink} to="/research-reports">
+            <Nav.Link as={NavLink} to="/research-reports" className={styles.navLink}>
               Research Reports
             </Nav.Link>
-            <Nav.Link as={NavLink} to="/compliance">
+            <Nav.Link as={NavLink} to="/compliance" className={styles.navLink}>
               Compliance
             </Nav.Link>
-            <Nav.Link as={NavLink} to="/contact-us">
+            <Nav.Link as={NavLink} to="/contact-us" className={styles.navLink}>
               Contact Us
             </Nav.Link>
 
             {/* More Dropdown */}
-            <div className="menu-item">
-              <span className="nav-link">More</span>
-              <div className="submenu">
-                <NavLink to="/more/disclaimer" className="submenu-item">
+            <div className={styles.menuItem}>
+              <span className={styles.navLink}>More</span>
+              <div className={styles.submenu}>
+                <NavLink to="/more/disclaimer" className={styles.submenuItem}>
                   Disclaimer
                 </NavLink>
-                <NavLink to="/more/refund-policy" className="submenu-item">
+                <NavLink to="/more/refund-policy" className={styles.submenuItem}>
                   Refund Policy
                 </NavLink>
                 <NavLink
                   to="/more/terms-and-conditions"
-                  className="submenu-item"
+                  className={styles.submenuItem}
                 >
                   Terms And Conditions
                 </NavLink>
-                <NavLink to="/more/privacy-policy" className="submenu-item">
+                <NavLink to="/more/privacy-policy" className={styles.submenuItem}>
                   Privacy Policy
                 </NavLink>
                 <NavLink
                   to="/more/customer-grievances"
-                  className="submenu-item"
+                  className={styles.submenuItem}
                 >
                   Customer Grievances
                 </NavLink>
                 <NavLink
                   to="/more/sebi-terms-and-conditions"
-                  className="submenu-item"
+                  className={styles.submenuItem}
                 >
                   Sebi Terms and Conditions
                 </NavLink>
-                <NavLink to="/more/pricing" className="submenu-item">
+                <NavLink to="/more/pricing" className={styles.submenuItem}>
                   Pricing
                 </NavLink>
-                <NavLink to="/more/investor-charter" className="submenu-item">
+                <NavLink to="/more/investor-charter" className={styles.submenuItem}>
                   Investor Charter
                 </NavLink>
-                <NavLink to="/more/complaint-board" className="submenu-item">
+                <NavLink to="/more/complaint-board" className={styles.submenuItem}>
                   Complaint Board
                 </NavLink>
               </div>
             </div>
           </Nav>
           {/* Right Section: Buttons */}
-          <div className="right-section">
-            <BootstrapButton className="try-free" href= "https://t.me/dilsetrader7" target="_blank" rel="noopener noreferrer">
+          <div className={styles.rightSection}>
+            <BootstrapButton className={styles.tryFree} href="https://t.me/dilsetrader7" target="_blank" rel="noopener noreferrer">
               Join Telegram
             </BootstrapButton>
           </div>
