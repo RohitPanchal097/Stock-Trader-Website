@@ -77,14 +77,12 @@
 
 .customToggler {
   color: white !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
 }
 
 .customToggler .navbarTogglerIcon {
-  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
-}
-
-.customToggler {
-  border-color: rgba(255, 255, 255, 0.5);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23ffffff' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  filter: brightness(0) invert(1);
 }
 
 .navbarBrand {
@@ -320,9 +318,11 @@
 
 @media (max-width: 991px) {
   .navLinks {
-    background-color: transparent;
-    padding: 0;
+    background-color: #000000 !important;
+    padding: 10px;
     margin: 0;
+    width: 100% !important;
+    flex-direction: column !important;
   }
   
   .submenu {
@@ -333,10 +333,12 @@
     transform: none;
     box-shadow: none;
     padding-left: 1rem;
+    background-color: #000000 !important;
   }
 
   .menuItem:hover .submenu {
     display: block;
+    background-color: #000000 !important;
   }
   
   .dropdownMenu {
@@ -344,7 +346,7 @@
     float: none !important;
     width: 100% !important;
     margin-top: 0 !important;
-    background-color: rgba(26, 26, 26, 0.9) !important;
+    background-color: #000000 !important;
   }
   
   .dropdownMenu::before {
@@ -357,7 +359,28 @@
     left: 0;
     right: 0;
     padding: 1rem;
+    background-color: #000000 !important;
+    width: 100% !important;
   }
+
+  .navbarCollapse.show {
+    background-color: #000000 !important;
+  }
+
+  .navItem, .navLink {
+    background-color: #000000 !important;
+  }
+
+  .rightSection {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    order: 1 !important;
+    display: block !important;
+    background-color: #000000 !important;
+    margin-bottom: 15px !important;
+  }
+
 } 
 
 [class*="menuItem"] {
