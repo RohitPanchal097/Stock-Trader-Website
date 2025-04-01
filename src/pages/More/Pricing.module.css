@@ -1,7 +1,7 @@
 .container {
   padding: 4rem 2rem;
-  background: #0a0a0a;
-  min-height: 100vh;
+  background: #000000;
+  min-height: 80vh;
   display: flex;
   justify-content: center;
   align-items: center;

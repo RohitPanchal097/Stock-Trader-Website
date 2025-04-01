@@ -2,6 +2,7 @@
 .testimonialSection {
   background-color: #000000;
   padding: 60px 0;
+  min-height: 70vh;
 }
 
 .container {
@@ -11,7 +12,7 @@
 }
 
 .sectionTitle {
-  font-size: 3rem;
+  font-size: 3.5rem;
   font-weight: 700;
   text-align: center;
   background: linear-gradient(90deg, #fff, #4ade80);
