@@ -6,7 +6,7 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  padding: 0.9rem 0.5%;
+  padding: 0.9rem 24px !important;
   background: black;
   min-height: 75vh;
   gap: -2rem;

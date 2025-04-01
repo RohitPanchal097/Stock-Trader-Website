@@ -12,17 +12,17 @@ import {
 
 import AppStoreImg from "../../assets/App-Store.png";
 import GoogleStoreImg from "../../assets/Google-Play.png";
-import './Footer.module.css';
+import styles from './Footer.module.css';
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-10 px-5 cursor-default w-full">
-      <div className="max-w-7xl mx-auto p-4">
+    <footer className="bg-black text-white py-8 px-4 cursor-default w-full">
+      <div className="max-w-7xl mx-auto">
         {/* Top Section */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-14">
           {/* Social Media Section */}
           <div className="flex flex-col gap-2 flex-wrap md:col-span-1">
-            <h3 className="text-base font-bold mb-3 text-left">
+            <h3 className={`text-base font-bold mb-3 text-left ${styles.socialMediaHeading}`}>
               Follow us on social media
             </h3>
             <div className="flex gap-3 cursor-pointer flex-wrap">
@@ -174,8 +174,8 @@ const Footer = () => {
             <p className="text-sm mb-4 p-4 text-[#6aff41] font-bold text-left md:text-center">
               Get real-time market insights & trade with ease.
             </p>
-            <div className="flex flex-col w-full gap-4">
-              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] md:w-[90%] lg:w-[100%]">
+            <div className={styles.storeContainer}>
+              <div className={styles.storeButton}>
                 <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" target="_blank">
                   <img
                     src={GoogleStoreImg}
@@ -184,7 +184,7 @@ const Footer = () => {
                   />
                 </a>
               </div>
-              <div className="p-2 border rounded-lg hover:scale-105 transition duration-300 shadow-lg w-[60%] md:w-[90%] lg:w-[100%]">
+              <div className={styles.storeButton}>
                 <a href="https://apps.apple.com/us/app/dil-se-trader/id6478790800" target="_blank">
                   <img
                     src={AppStoreImg}
@@ -198,7 +198,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Section */}
-        <div className="mt-10 text-left md:text-center text-sm text-[#777777]">
+        <div className="mt-10 text-center text-sm text-[#777777]">
           <p className="font-bold text-lg mt-4">©2025 Dil Se Trader</p>
           <p>All rights reserved</p>
         </div>

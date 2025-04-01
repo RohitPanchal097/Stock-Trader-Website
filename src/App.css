@@ -5,3 +5,39 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+/* Remove horizontal lines between sections */
+.w-full > div,
+.w-full > section {
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* For any HR tags */
+hr {
+  display: none !important;
+}
+
+/* html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+  .d-flex {
+    display: flex;
+  }
+  
+  .flex-column {
+    flex-direction: column;
+  }
+  
+  .flex-fill {
+    flex: 1;
+  }
+  
+  .min-vh-100 {
+    min-height: 100vh;
+  } */

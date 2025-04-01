@@ -1,13 +1,15 @@
 .appSection {
-  background-color: #000;
-  padding: 4rem 0;
+  background-color: black;
+  padding: 3rem 0;
+  margin-bottom: 0;
+  border-bottom: none;
 }
 
 .container {
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 1rem;
+  padding: 0 24px;
 }
 
 .content {
@@ -21,6 +23,7 @@
   color: #fff;
   margin-bottom: 2rem;
   width: 100%;
+  text-align: center;                                                     
 }
 
 .heading {
@@ -38,7 +41,9 @@
 .downloadArea {
   display: flex;
   align-items: center;
+  justify-content: center;
   flex-direction: column;
+  width: 100%;
 }
 
 .qrCode {
@@ -54,9 +59,9 @@
 .downloadBtn {
   background: linear-gradient(45deg, #00ff66, #00cc52);
   border: none;
-  padding: 0.75rem 1.5rem;
+  padding: 0.5rem 0.75rem;
   border-radius: 50px;
-  font-size: 0.9rem;
+  font-size: 0.7rem;
   font-weight: 600;
   color: #000;
   cursor: pointer;
@@ -65,6 +70,7 @@
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   display: flex;
   align-items: center;
+  width: 100%;
 }
 
 .downloadBtn:hover {
@@ -81,10 +87,10 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.5),
     transparent
   );
-  animation: btnShine 3s linear infinite;
+  animation: btnShine 5s linear infinite;
 }
 
 @keyframes btnShine {
@@ -97,7 +103,8 @@
 }
 
 .arrow {
-  margin-left: 0.5rem;
+  margin-left: 0.3rem;
+  font-size: 0.7rem;
 }
 
 .imageContent {
@@ -107,12 +114,16 @@
 }
 
 .appImage {
-  max-width: 100%;
+  max-width: 65%;
   height: auto;
 }
 
 /* Media query for tablet and desktop */
 @media (min-width: 768px) {
+  .appSection {
+    padding: 4rem 0;
+  }
+  
   .content {
     flex-direction: row;
   }
@@ -120,6 +131,7 @@
   .textContent {
     width: 50%;
     margin-bottom: 0;
+    text-align: left;
   }
   
   .imageContent {
@@ -136,7 +148,9 @@
   }
   
   .downloadBtn {
-    width: auto;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+    width: auto;    
   }
 }
 
@@ -149,14 +163,20 @@
 
 .downloadBtns {
   display: flex;
-  gap: 1rem;
-  flex-direction: column;
+  gap: 0.5rem;
+  flex-direction: row;
   width: 100%;
+  justify-content: center;
+  align-items: center;
 }
 
 @media (min-width: 576px) {
   .downloadBtns {
-    flex-direction: row;
+    width: auto;
+    justify-content: center;
+  }
+  
+  .downloadBtn {
     width: auto;
   }
 }
@@ -165,22 +185,3 @@
   text-decoration: none;
 }
 
-/* Additional mobile-specific styles */
-@media (max-width: 576px) {
-  .heading {
-    font-size: 1.75rem;
-  }
-  
-  .description {
-    font-size: 1rem;
-  }
-  
-  .appImage {
-    max-width: 280px;
-  }
-  
-  .downloadBtn {
-    width: 100%;
-    justify-content: center;
-  }
-}
