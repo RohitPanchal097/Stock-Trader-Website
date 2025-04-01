@@ -7,6 +7,8 @@ import {
 import styles from "./NavBar.module.css";
 import { NavLink } from "react-router";
 import { useState, useEffect } from "react";
+// import { BsGrid } from "react-icons/bs";
+import { TfiMenu } from "react-icons/tfi";
 
 function NavScrollExample() {
   const [scrolled, setScrolled] = useState(false);
@@ -39,7 +41,9 @@ function NavScrollExample() {
         <Navbar.Toggle
           aria-controls="basic-navbar-nav"
           className={styles.customToggler}
-        />
+        >
+          <TfiMenu className={styles.toggleIcon} />
+        </Navbar.Toggle>
         <Navbar.Collapse id="basic-navbar-nav">
           {/* Center Section: Navigation Links */}
           <Nav className={`mx-auto ${styles.navLinks}`}>
