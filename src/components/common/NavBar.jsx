@@ -46,7 +46,7 @@ function NavScrollExample() {
     >
       <Container className={styles.container}>
         {/* Left Section: Logo */}
-        <Navbar.Brand className={styles.logo} href="#">
+        <Navbar.Brand className={styles.logo} as={NavLink} to="/">
           DilSeTrader
         </Navbar.Brand>
         <Navbar.Toggle

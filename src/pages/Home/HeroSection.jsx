@@ -107,12 +107,12 @@ const HeroSection = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className={styles["scroll-indicator"]}>
+      {/* /* <div className={styles["scroll-indicator"]}>
         <div className={styles["mouse"]}>
           <div className={styles["wheel"]}></div>
         </div>
         <p>Scroll down</p>
-      </div>
+      </div> */}
     </div>
   );
 };

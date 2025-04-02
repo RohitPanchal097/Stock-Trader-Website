@@ -11,6 +11,7 @@
   position: relative;
   min-height: 100vh;
   width: 100%;
+  padding: 2rem 0 2rem 0;
   overflow: hidden;
   background-color: #050505;
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -436,19 +437,8 @@
   font-size: 24px;
 }
 
-/* Scroll Indicator */
-.scroll-indicator {
-  position: absolute;
-  bottom: 2rem;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  opacity: 0;
-  animation: fadeIn 1s ease forwards;
-  animation-delay: 2s;
-}
+
+
 
 .mouse {
   width: 30px;
@@ -459,22 +449,8 @@
   margin-bottom: 10px;
 }
 
-.wheel {
-  width: 6px;
-  height: 10px;
-  background: #00ff66;
-  border-radius: 3px;
-  position: absolute;
-  top: 10px;
-  left: 50%;
-  transform: translateX(-50%);
-  animation: scrollWheel 2s ease-in-out infinite;
-}
 
-.scroll-indicator p {
-  font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.5);
-}
+
 
 /* Animations */
 @keyframes float {

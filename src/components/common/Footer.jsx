@@ -167,7 +167,7 @@ const Footer = () => {
 
           {/* QR Code Section */}
           <div className="flex flex-col gap-2 items-start md:items-center md:col-span-1">
-            <h3 className="text-xl font-bold mb-4 text-left md:text-center">
+            <h3 className="text-xl font-bold mb-2 text-left md:text-center">
               Experience <span className="text-[#6aff41]">Trading</span> On The
               Go!
             </h3>
