@@ -1,8 +1,10 @@
 import React from 'react'
-
+import HomeSection from './HomeSection'
 const McxCommodity = () => {
   return (
-    <div>McxCommodity</div>
+    <div>
+      <HomeSection />
+    </div>
   )
 }
 
