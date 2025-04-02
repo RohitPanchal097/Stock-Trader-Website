@@ -1,0 +1,139 @@
+.benefitsSection {
+  background: #050505;
+  padding: 4rem 0;
+  color: white;
+  overflow: hidden;
+}
+
+.mainContainer {
+  background: rgba(0, 255, 102, 0.02);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.sectionTitleWrapper {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  position: relative;
+}
+
+.sectionTitle::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: #00ff66;
+  border-radius: 2px;
+}
+
+.imageContainer {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(0, 255, 102, 0.1);
+  transition: all 0.3s ease;
+}
+
+.teamImage {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.imageContainer:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.imageContainer:hover .teamImage {
+  transform: scale(1.02);
+}
+
+.benefitsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+
+.benefitItem {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 255, 102, 0.02);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 255, 102, 0.1);
+  transition: all 0.3s ease;
+}
+
+.benefitItem:hover {
+  transform: translateY(-3px);
+  background: rgba(0, 255, 102, 0.05);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.checkmark {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #00ff66;
+  color: #000;
+  font-size: 1rem;
+  margin-right: 1.5rem;
+  flex-shrink: 0;
+}
+
+.benefitItem p {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .benefitsSection {
+    padding: 2rem 0;
+  }
+
+  .sectionTitle {
+    font-size: 2.5rem;
+  }
+
+  .imageContainer {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .benefitItem {
+    padding: 1.2rem;
+  }
+
+  .checkmark {
+    width: 25px;
+    height: 25px;
+    margin-right: 1rem;
+  }
+}

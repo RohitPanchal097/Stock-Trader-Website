@@ -1,12 +1,13 @@
 import React from "react";
 import styles from "./AboutMentor.module.css";
+import GokulSir from "../../assets/gokulSir.png"
 
 const AboutMentor = () => {
   return (
     <div className={styles.mentorShowcase}>
       <div className={styles.mentorContent}>
         <div className={styles.mentorImageContainer}>
-          <img src="src\assets\gokulSir.png" alt="Gokul Sir" className={styles.mentorImage} />
+          <img src={GokulSir} alt="Gokul Sir" className={styles.mentorImage} />
           <div className={styles.mentorGlow}></div>
         </div>
 
