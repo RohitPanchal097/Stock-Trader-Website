@@ -23,7 +23,7 @@
   color: #fff;
   margin-bottom: 2rem;
   width: 100%;
-  text-align: center;                                                     
+  text-align: left;                                                     
 }
 
 .heading {
@@ -118,6 +118,34 @@
   height: auto;
 }
 
+/* Mobile-specific styles */
+@media (max-width: 767px) {
+  .textContent {
+    text-align: center;
+  }
+  
+  .heading {
+    text-align: center;
+  }
+  
+  .description {
+    text-align: center;
+  }
+  
+  .qrCode {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .downloadBtn {
+    justify-content: center;
+  }
+  
+  .storeContainer {
+    justify-content: center;
+  }
+}
+
 /* Media query for tablet and desktop */
 @media (min-width: 768px) {
   .appSection {
@@ -185,3 +213,28 @@
   text-decoration: none;
 }
 
+.storeContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.storeButton {
+  padding: 8px;
+  border: 1px solid #5b5c5b;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  width: 45%;
+  max-width: 150px;
+}
+
+.storeButton:hover {
+  transform: scale(1.05);
+}
+
+.storeButton img {
+  width: 100%;
+  height: auto;
+} 

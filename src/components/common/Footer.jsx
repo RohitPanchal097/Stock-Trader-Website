@@ -109,7 +109,7 @@ const Footer = () => {
               <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41] text-left">
                 Quick Links
               </h3>
-              <ul className="space-y-2 text-[#777777] cursor-pointer font-bold mt-2">
+              <ul className="space-y-2 text-[#777777] cursor-pointer font-bold mt-2 list-none p-0">
                 <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
                   Home
                 </li>
@@ -139,7 +139,7 @@ const Footer = () => {
               <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41] text-left">
                 Policies and Compliance
               </h3>
-              <ul className="space-y-2 cursor-pointer font-bold text-[#777777]">
+              <ul className="space-y-2 cursor-pointer font-bold text-[#777777] list-none p-0">
                 <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
                   SEBI Circular Link
                 </li>
