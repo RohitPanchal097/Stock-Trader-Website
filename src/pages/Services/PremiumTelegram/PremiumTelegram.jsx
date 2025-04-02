@@ -24,6 +24,7 @@ const PremiumTelegram = () => {
       <Achievements />
       <Testimonials />
       <AboutMentor />
+      
     </>
   )
 }

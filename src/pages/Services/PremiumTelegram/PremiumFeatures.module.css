@@ -39,7 +39,7 @@
 
 .subtitle {
   font-size: 1.1rem;
-  color: #666;
+  color: #ffffff;
   max-width: 650px;
   margin: 0 auto;
   line-height: 1.6;
@@ -128,7 +128,7 @@
 
 .featureDescription {
   font-size: 0.95rem;
-  color: #666;
+  color: #ffffff;
   line-height: 1.5;
   margin-top: 0;
 }

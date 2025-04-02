@@ -150,7 +150,7 @@
   .card:hover .cardText {
     transform: translateZ(20px);
     text-shadow: 0 0 15px rgba(0, 255, 102, 0.5);
-    color: #5ef399;
+    /* color: #5ef399; */
   }
   
   /* Modern floating shapes in the background */
