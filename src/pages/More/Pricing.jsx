@@ -7,7 +7,7 @@ import premiumImage from "/src/assets/PremiumChannel.webp";
 import proImage from "/src/assets/MCXPremium.webp";
 import eliteImage from "/src/assets/AlgoTrading.webp";
 
-const ServiceCard = ({ image, title, description, isRecommended }) => {
+const ServiceCard = ({ image, title, description, isRecommended, link }) => {
   return (
     <div
       className={`${styles.card} ${isRecommended ? styles.recommended : ""}`}
@@ -21,10 +21,15 @@ const ServiceCard = ({ image, title, description, isRecommended }) => {
       {isRecommended && (
         <div className={styles.recommendedBadge}>Recommended</div>
       )}
-      <button className={styles.learnMoreBtn}>
+      <a
+        href={link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={styles.learnMoreBtn}
+      >
         <span className={styles.btnText}>Learn More</span>
         <span className={styles.btnShine}></span>
-      </button>
+      </a>
     </div>
   );
 };
@@ -38,30 +43,35 @@ const Pricing = () => {
       title: "INTRADAY LAKHPATI WEBINAR",
       description: "5-STAR Trading Setup + Indicator",
       isRecommended: false,
+      link: "https://workshop.dilsetrader.in/",
     },
     {
       image: standardImage,
       title: "2025 TRADING MASTER BUNDLE",
       description: "(With Buy/Sell Indicator)",
       isRecommended: false,
+      link: "https://dilsetrader.com/course/pOCZZswVGf",
     },
     {
       image: proImage,
       title: "PREMIUM TELEGRAM CHANNEL",
       description: "DIL SE TRADER SEBI Registered",
       isRecommended: true,
+      link: "https://wa.me/your-number?text=Interested%20in%20Premium%20Telegram%20Channel",
     },
     {
       image: premiumImage,
       title: "MCX COMMODITY PREMIUM GROUP",
       description: "DIL SE TRADER SEBI Registered",
       isRecommended: false,
+      link: "https://wa.me/your-number?text=Interested%20in%20MCX%20Commodity%20Premium%20Group",
     },
     {
       image: eliteImage,
       title: "ALGO TRADING VIP GROUP",
       description: "DIL SE TRADER SEBI Registered",
       isRecommended: false,
+      link: "https://dilsetrader.com/g/DqZnCfOZ35",
     },
   ];
 
