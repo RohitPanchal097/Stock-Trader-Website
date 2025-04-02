@@ -595,6 +595,12 @@
   }
 }
 
+@media (max-width: 768px) {
+  .background-image {
+    display: none;
+  }
+}
+
 /* Adding styles for background image */
 .background-image {
   position: absolute;
