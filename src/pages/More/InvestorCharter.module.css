@@ -443,7 +443,8 @@
 }
 
 .charterContainer {
-  background-color: #0a0a0a;
+  /* background-color: pink; */
+  background-color: var(--dark-100);
   min-height: 100vh;
   padding: 2rem 10px !important;
   position: relative;
