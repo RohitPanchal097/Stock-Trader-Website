@@ -3,10 +3,12 @@ import HomeSection from './HomeSection'
 import MCXPremium from './MCXPremium'
 import McxFeatures from './McxFeatures'
 import McxBenefits from './McxBenefits'
-import AppSection from '../../Home/AppSection'
+import AppSection from '../../home/AppSection'
 import AboutMentor from '../../../components/common/AboutMentor'
-import McxFaqs from './McxFaqs'
 import MCXJoin from './MCXJoin'
+import { McxFaqsData } from './McxFaqsData'
+import Faqs from '../../../components/common/Faqs'
+
 
 const McxCommodity = () => {
   return (
@@ -18,7 +20,7 @@ const McxCommodity = () => {
       <AppSection />
       <AboutMentor />
       <MCXJoin />
-      <McxFaqs />
+      <Faqs faqs={McxFaqsData} />
     </div>
   )
 }

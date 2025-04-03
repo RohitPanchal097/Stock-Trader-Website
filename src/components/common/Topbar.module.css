@@ -1,0 +1,104 @@
+.topbarWrapper {
+  background-color: #111111;
+  color: #e0e0e0;
+  padding: 8px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1030;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contactInfo {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.contactLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contactLink:hover {
+  color: #4caf50;
+  transform: translateY(-1px);
+}
+
+.icon {
+  font-size: 1.1rem;
+  animation: bounce 1s infinite;
+  color: #4caf50;
+}
+
+.sebiInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sebiLogo {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  filter: brightness(0.9);
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .contactInfo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .sebiInfo {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactLink span,
+  .sebiInfo span {
+    font-size: 0.9rem;
+  }
+}
+
+/* Update the body padding to account for both bars */
+:global(body) {
+  padding-top: 125px; /* 45px (Topbar) + 80px (Navbar) */
+}
+
+@media (max-width: 480px) {
+  :global(body) {
+    padding-top: 115px; /* 45px (Topbar) + 70px (Navbar at mobile) */
+  }
+}

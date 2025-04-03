@@ -1,14 +1,3 @@
-<<<<<<< Updated upstream
-import React from 'react'
-
-const ResearchContainer = () => {
-  return (
-    <div>ResearchContainer</div>
-  )
-}
-
-export default ResearchContainer
-=======
 import React from "react";
 import { ArrowDownToLine, BarChart4, TrendingUp, PieChart, Calendar, FileText } from 'lucide-react';
 
@@ -124,4 +113,3 @@ const ResearchContainer = () => {
 
 
 export default ResearchContainer;
->>>>>>> Stashed changes

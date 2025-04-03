@@ -58,14 +58,7 @@
   border-image: linear-gradient(90deg, #00ff40, #3333ff) 1;
   padding: 1.7rem 8rem;
   position: relative;
-  clip-path: polygon(
-    0% 0%, 
-    92% 0, 
-    100% 30%, 
-    100% 100%, 
-    8% 100%, 
-    0 70%
-  );
+  clip-path: polygon(0% 0%, 92% 0, 100% 30%, 100% 100%, 8% 100%, 0 70%);
   margin-top: 2rem;
   text-shadow: 0 0 5px rgba(255, 0, 204, 0.5);
   letter-spacing: 1px;
@@ -76,15 +69,12 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(255, 0, 204, 0.2), rgba(51, 51, 255, 0.2));
-  clip-path: polygon(
-    0% 0%, 
-    92% 0, 
-    100% 30%, 
-    100% 100%, 
-    8% 100%, 
-    0 70%
+  background: linear-gradient(
+    90deg,
+    rgba(255, 0, 204, 0.2),
+    rgba(51, 51, 255, 0.2)
   );
+  clip-path: polygon(0% 0%, 92% 0, 100% 30%, 100% 100%, 8% 100%, 0 70%);
   z-index: -1;
   transition: all 0.3s ease;
   transform: scale(1.02);
@@ -94,9 +84,7 @@
 .talkButton:hover {
   transform: translateY(-5px) scale(1.02);
   text-shadow: 0 0 10px rgba(255, 0, 204, 0.8);
-  box-shadow: 
-    0 5px 15px rgba(255, 0, 204, 0.3),
-    0 0 30px rgba(51, 51, 255, 0.3);
+  box-shadow: 0 5px 15px rgba(255, 0, 204, 0.3), 0 0 30px rgba(51, 51, 255, 0.3);
 }
 
 .talkButton:hover::before {
@@ -221,7 +209,7 @@
     font-size: 0.5rem;
   }
 
-  .description{
+  .description {
     text-align: left;
     /* padding-left: 1.5rem;*/
     font-size: 1.2rem;
@@ -260,4 +248,72 @@
   .glitchText {
     font-size: 2.5rem;
   }
+}
+
+.contactContainer {
+  background: #111827;
+  background: linear-gradient(to bottom, #000000, #111827);
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Deep black background with subtle gradient overlay */
+.contactContainer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+      circle at 20% 20%,
+      rgba(17, 24, 39, 0.9) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(13, 19, 31, 0.9) 0%,
+      transparent 50%
+    );
+  z-index: 0;
+}
+
+/* Gold accent colors for headings and icons */
+.gradientText {
+  background: linear-gradient(45deg, #ffd700 0%, #ffa500 50%, #ffd700 100%);
+}
+
+.glassCard {
+  background: rgba(17, 24, 39, 0.8);
+  border: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.icon,
+.contactDetails h3,
+.socialTitle {
+  color: #ffd700;
+}
+
+.formSection input,
+.formSection textarea {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 215, 0, 0.1);
+  color: #e5e7eb;
+}
+
+.formSection input:focus,
+.formSection textarea:focus {
+  background: rgba(0, 0, 0, 0.6);
+  border-color: #ffd700;
+}
+
+.formTitle,
+.formSection label {
+  color: #ffd700;
+}
+
+.submitBtn {
+  background: linear-gradient(45deg, #ffd700, #ffa500);
+  color: #000000;
 }
