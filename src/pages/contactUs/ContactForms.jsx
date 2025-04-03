@@ -44,7 +44,7 @@ const ContactForms = () => {
       <section className={styles.heroSection}>
         <div className={styles.glowCircle}></div>
         <h1 className={styles.mainTitle}>
-          Want to get in touch?
+          Get In Touch With Us?
           <span className={styles.accent}>Contact Us</span>
         </h1>
         <p className={styles.subtitle}>

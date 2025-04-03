@@ -2,13 +2,10 @@
   background-color: #111111;
   color: #e0e0e0;
   padding: 8px 0;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
   width: 100%;
-  z-index: 1030;
+  z-index: 1010;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
 }
 
 .topbar {
@@ -109,5 +106,5 @@
 
 /* Update the body padding to account for both bars */
 :global(body) {
-  padding-top: 0; /* Remove padding */
+  padding-top: 0;
 }

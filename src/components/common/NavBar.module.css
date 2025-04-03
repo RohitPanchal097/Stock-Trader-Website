@@ -1,6 +1,6 @@
 .navbar {
-  position: fixed;
-  top: 45px;
+  position: sticky;
+  top: 0;
   left: 0;
   right: 0;
   height: 80px;
@@ -21,7 +21,7 @@
 .logo {
   color: white !important;
   font-size: 26px;
-  font-weight: 600;
+  font-weight: 700;
   margin-right: 2rem;
   padding-left: 0.6rem;
   letter-spacing: -0.5px;
@@ -34,7 +34,7 @@
   display: flex;
   gap: 8px;
   color: #e0e0e0 !important;
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: rgb(28, 25, 25)!important;
   padding: 6px 8px;
   border-radius: 25px;
   margin: 0 15px 0 30px;

@@ -29,7 +29,7 @@ hr {
 .flex-fill {
   flex: 1 1 auto;
   background-color: #000000;
-  margin-top: 125px; /* Exactly matches Topbar (45px) + Navbar (80px) */
+  /* margin-top: 125px; Exactly matches Topbar (45px) + Navbar (80px) */
   min-height: calc(100vh - 125px);
 }
 
