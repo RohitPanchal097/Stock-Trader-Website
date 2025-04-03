@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 import React from 'react'
 
 const ResearchContainer = () => {
@@ -7,3 +8,120 @@ const ResearchContainer = () => {
 }
 
 export default ResearchContainer
+=======
+import React from "react";
+import { ArrowDownToLine, BarChart4, TrendingUp, PieChart, Calendar, FileText } from 'lucide-react';
+
+const reportData = [
+  {
+    title: "Daily Market Analysis",
+    frequency: "Published every trading day",
+    points: [
+      "Market opening and closing trends",
+      "Key support & resistance levels",
+      "Sector-wise performance",
+      "Major global & domestic news impact",
+    ],
+    buttonText: "Download Report",
+    icon: <BarChart4 className="text-[#6aff41]" />, 
+    accentColor: "#6aff41",
+  },
+  {
+    title: "Weekly Market Outlook",
+    frequency: "Published every Sunday",
+    points: [
+      "Weekly market performance summary",
+      "Upcoming events & impact analysis",
+      "Stock recommendations for the upcoming week",
+      "Sector & industry trends",
+    ],
+    buttonText: "Download Report",
+    icon: <Calendar className="text-[#3cef43]" />, 
+    accentColor: "#3cef43",
+  },
+  {
+    title: "Stock-Specific Research Reports",
+    frequency: "As per market developments",
+    points: [
+      "Fundamental & technical analysis of specific stocks",
+      "Key financial metrics, valuation & growth potential",
+      "Short-term & long-term investment insights",
+    ],
+    buttonText: "Download Report",
+    icon: <TrendingUp className="text-[#777777]" />, 
+    accentColor: "#777777",
+  },
+  {
+    title: "Model Portfolio Recommendations",
+    subtitle: "(As per SEBI Guidelines)",
+    frequency: "Monthly updates",
+    points: [
+      "Pre-defined investment baskets based on risk profile",
+      "Stock weightages & selection rationale",
+      "Performance tracking against benchmark indices",
+      "Rebalancing recommendations",
+    ],
+    buttonText: "Download Report",
+    icon: <PieChart className="text-[#151a27]" />, 
+    accentColor: "#151a27",
+  },
+  {
+    title: "Sector & Thematic Reports",
+    frequency: "Monthly & quarterly updates",
+    points: [
+      "In-depth analysis of specific sectors (e.g., IT, Banking, FMCG)",
+      "Impact of economic & policy changes on industries",
+      "Future trends & investment opportunities",
+    ],
+    buttonText: "Download Report",
+    icon: <FileText className="text-[#8f8f8f]" />, 
+    accentColor: "#8f8f8f",
+  },
+];
+
+const ResearchContainer = () => {
+  return (
+    <div className="bg-[#0d0d0d] text-white my-4 !py-14 !px-6 md:!px-16 lg:!px-32 min-h-screen flex flex-col items-center relative overflow-hidden">
+      {/* Improved Gradient Background */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0c0d0d] via-[#151a27] to-[#3cef43] opacity-25 blur-2xl"></div>
+      <div className="absolute inset-0 bg-radial-gradient from-transparent via-[#3cef43]/10 to-transparent opacity-20"></div>
+
+      <div className="!max-w-4xl w-full !space-y-10 relative z-10 bg-transparent">
+        {reportData.map((report, index) => (
+          <div
+            key={index}
+            className={`relative !bg-[#151a27]/40 backdrop-blur-lg !p-6 rounded rounded-2xl shadow !shadow-xl border border-gray-700 transition-all hover:scale-[1.05] hover:shadow-green-500/20 ${index % 2 === 0 ? 'md:!ml-auto md:!w-3/4' : 'md:!mr-auto md:!w-3/4'}`}
+          >
+            <div className="flex items-center !gap-4 !mb-4">
+              <div className="!p-3 bg-black rounded-full border border-gray-700 shadow-md">
+                {report.icon}
+              </div>
+              <div>
+                <h3 className="!text-2xl font-semibold text-[#6aff41] !drop-shadow-lg">{report.title}</h3>
+                {report.subtitle && (
+                  <p className="text-sm text-gray-400">{report.subtitle}</p>
+                )}
+                <p className="text-gray-400 text-sm">{report.frequency}</p>
+              </div>
+            </div>
+            <ul className="text-gray-300 !mb-6 !space-y-2">
+              {report.points.map((point, i) => (
+                <li key={i} className="flex items-start text-sm">
+                  <span className="!w-2 !h-2 rounded-full bg-[#3cef43] !mt-2 !mr-2"></span>
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <button className="w-full bg-gradient-to-r from-[#3cef43] to-[#6aff41] text-black !py-2 rounded-lg font-medium flex items-center justify-center !gap-2 hover:from-[#6aff41] hover:to-[#3cef43] transition-all shadow-md">
+              <ArrowDownToLine size={16} /> {report.buttonText}
+            </button>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+
+export default ResearchContainer;
+>>>>>>> Stashed changes
