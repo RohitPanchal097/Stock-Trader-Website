@@ -1,4 +1,5 @@
 import React from "react";
+import { motion } from "framer-motion";  // Import Framer Motion
 import { ArrowDownToLine, BarChart4, TrendingUp, PieChart, Calendar, FileText } from 'lucide-react';
 
 const reportData = [
@@ -37,8 +38,8 @@ const reportData = [
       "Short-term & long-term investment insights",
     ],
     buttonText: "Download Report",
-    icon: <TrendingUp className="text-[#777777]" />, 
-    accentColor: "#777777",
+    icon: <TrendingUp  className="text-[#3cef43]" />, 
+    accentColor: "#3cef43",
   },
   {
     title: "Model Portfolio Recommendations",
@@ -51,8 +52,8 @@ const reportData = [
       "Rebalancing recommendations",
     ],
     buttonText: "Download Report",
-    icon: <PieChart className="text-[#151a27]" />, 
-    accentColor: "#151a27",
+    icon: <PieChart  className="text-[#3cef43]" />, 
+    accentColor: "#3cef43",
   },
   {
     title: "Sector & Thematic Reports",
@@ -63,26 +64,56 @@ const reportData = [
       "Future trends & investment opportunities",
     ],
     buttonText: "Download Report",
-    icon: <FileText className="text-[#8f8f8f]" />, 
-    accentColor: "#8f8f8f",
+    icon: <FileText  className="text-[#3cef43]" />, 
+    accentColor: "#3cef43",
   },
 ];
 
 const ResearchContainer = () => {
   return (
-    <div className="bg-[#0d0d0d] text-white my-4 !py-14 !px-6 md:!px-16 lg:!px-32 min-h-screen flex flex-col items-center relative overflow-hidden">
-      {/* Improved Gradient Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0c0d0d] via-[#151a27] to-[#3cef43] opacity-25 blur-2xl"></div>
-      <div className="absolute inset-0 bg-radial-gradient from-transparent via-[#3cef43]/10 to-transparent opacity-20"></div>
+    <motion.div 
+      className="bg-[#0d0d0d] text-white !py-14 !px-6 md:!px-16 lg:!px-32 min-h-screen min-h-full flex flex-col items-center relative overflow-hidden"
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 1 }}
+    >
+      {/* Background Effects with Animation */}
+      <motion.div 
+        className="absolute inset-0 bg-gradient-to-br from-[#0c0c14] via-[#151a27] to-[#0a0a0a] opacity-90"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 1.2 }}
+      ></motion.div>
+      
+      {/* Primary Glow Effect */}
+      <motion.div 
+        className="absolute top-0 left-0 right-0 h-1/2 bg-gradient-to-b from-[#3cef43]/20 via-[#3cef43]/5 to-transparent blur-3xl"
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.5 }}
+      ></motion.div>
+      
+      {/* Secondary Accent Glow */}
+      <motion.div 
+        className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-[#6aff41]/10 via-[#151a27]/30 to-transparent blur-3xl"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.5 }}
+      ></motion.div>
 
-      <div className="!max-w-4xl w-full !space-y-10 relative z-10 bg-transparent">
+      <motion.div className="!max-w-4xl w-full !space-y-10 relative z-10 bg-transparent">
         {reportData.map((report, index) => (
-          <div
+          <motion.div
             key={index}
-            className={`relative !bg-[#151a27]/40 backdrop-blur-lg !p-6 rounded rounded-2xl shadow !shadow-xl border border-gray-700 transition-all hover:scale-[1.05] hover:shadow-green-500/20 ${index % 2 === 0 ? 'md:!ml-auto md:!w-3/4' : 'md:!mr-auto md:!w-3/4'}`}
+            className={`relative !bg-[#151a27]/40 backdrop-blur-lg !p-6 rounded rounded-2xl shadow-xl border border-gray-700 transition-all hover:scale-[1.05] hover:shadow-green-500/20 ${
+              index % 2 === 0 ? 'md:!ml-auto md:!w-3/4' : 'md:!mr-auto md:!w-3/4'
+            }`}
+            initial={{ opacity: 0, scale: 0.9, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: index * 0.2 }}
           >
             <div className="flex items-center !gap-4 !mb-4">
-              <div className="!p-3 bg-black rounded-full border border-gray-700 shadow-md">
+              <div className="!p-3 bg-black rounded rounded-full border border-gray-700 shadow-md">
                 {report.icon}
               </div>
               <div>
@@ -96,20 +127,23 @@ const ResearchContainer = () => {
             <ul className="text-gray-300 !mb-6 !space-y-2">
               {report.points.map((point, i) => (
                 <li key={i} className="flex items-start text-sm">
-                  <span className="!w-2 !h-2 rounded-full bg-[#3cef43] !mt-2 !mr-2"></span>
+                  <span className="!w-2 !h-2 rounded rounded-full bg-[#3cef43] !mt-2 !mr-2"></span>
                   {point}
                 </li>
               ))}
             </ul>
-            <button className="w-full bg-gradient-to-r from-[#3cef43] to-[#6aff41] text-black !py-2 rounded-lg font-medium flex items-center justify-center !gap-2 hover:from-[#6aff41] hover:to-[#3cef43] transition-all shadow-md">
+            <motion.button 
+              className="w-full bg-gradient-to-r from-[#3cef43] to-[#6aff41] text-black !py-2 rounded rounded-xl font-medium flex items-center justify-center !gap-2 hover:from-[#6aff41] hover:to-[#3cef43] transition-all shadow-md"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
               <ArrowDownToLine size={16} /> {report.buttonText}
-            </button>
-          </div>
+            </motion.button>
+          </motion.div>
         ))}
-      </div>
-    </div>
+      </motion.div>
+    </motion.div>
   );
 };
-
 
 export default ResearchContainer;

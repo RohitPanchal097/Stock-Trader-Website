@@ -9,7 +9,11 @@ function App() {
     <div className="d-flex flex-column min-vh-100">
       <Topbar />
       <NavBar />
+<<<<<<< Updated upstream
       <main className="flex-fill">
+=======
+      <div className="flex-fill mt-[80px] pt-5 bg-black-500">
+>>>>>>> Stashed changes
         <Outlet />
       </main>
       <Footer />
