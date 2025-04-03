@@ -2,7 +2,7 @@ import React from "react";
 
 const PrivacyPolicy = () => {
   return (
-    <div className="bg-gradient-to-b from-black via-[#151a27] to-gray-700 text-gray-300 min-h-screen flex justify-center items-center !p-8 flex flex-col ">
+    <div className="bg-gradient-to-br from-black via-gray-800 to-blue-900 text-gray-300 min-h-screen flex justify-center items-center !p-8 flex flex-col ">
       <div className=" w-full !p-2 rounded-2xl shadow-lg ">
       <h1 className="text-3xl font-bold text-center text-white">Gokul Chhabra</h1>
         <p className="text-center text-gray-400 !mt-1">SEBI Registered Research Analyst <span className="text-[#6aff41]">INH000014827</span></p>

@@ -46,7 +46,7 @@ const MentorIntro = () => {
         </div>
       </div>
     </div>
-      </div>
+  </div>
    
   )
 }
