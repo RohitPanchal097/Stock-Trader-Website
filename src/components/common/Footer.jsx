@@ -9,12 +9,20 @@ import {
   FaEnvelope,
   FaPhone,
 } from "react-icons/fa";
+import { NavLink } from "react-router";
 
 import AppStoreImg from "../../assets/App-Store.png";
 import GoogleStoreImg from "../../assets/Google-Play.png";
 import styles from "./Footer.module.css";
 
 const Footer = () => {
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
   return (
     <footer className="bg-black text-white py-8 px-4 cursor-default w-full ">
       <div className="max-w-7xl mx-auto mt-5">
@@ -135,25 +143,25 @@ const Footer = () => {
               </h3>
               <ul className="space-y-2 text-[#777777] cursor-pointer font-bold mt-2 list-none p-0">
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Home
-                </li>
-                <li className="cursor-pointer hover:text-[##fff] space-y-2 mt-3">
-                  About Us
+                  <NavLink to="/" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Home</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Services
+                  <NavLink to="/about-us" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>About Us</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Research Reports
+                  <NavLink to="/services" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Services</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Compliance
+                  <NavLink to="/research-reports" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Research Reports</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Disclaimer
+                  <NavLink to="/compliance" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Compliance</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Contact Us
+                  <NavLink to="/more/disclaimer" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Disclaimer</NavLink>
+                </li>
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
+                  <NavLink to="/contact-us" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Contact Us</NavLink>
                 </li>
               </ul>
             </div>
@@ -165,25 +173,25 @@ const Footer = () => {
               </h3>
               <ul className="space-y-2 cursor-pointer font-bold text-[#777777] list-none p-0">
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  SEBI Circular Link
+                  <NavLink to="/more/sebi-terms-and-conditions" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>SEBI Circular Link</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Refund Policy
+                  <NavLink to="/more/refund-policy" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Refund Policy</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Privacy Policy
+                  <NavLink to="/more/privacy-policy" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Privacy Policy</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Terms and Conditions
+                  <NavLink to="/more/terms-and-conditions" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Terms and Conditions</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Customer Grievancesm
+                  <NavLink to="/more/customer-grievances" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Customer Grievances</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Compliance Audit
+                  <NavLink to="/compliance" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Compliance Audit</NavLink>
                 </li>
                 <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
-                  Report Link
+                  <NavLink to="/research-reports" className={({ isActive }) => `${styles.footerLink} ${isActive ? styles.activeLink : ''}`} onClick={scrollToTop}>Report Link</NavLink>
                 </li>
               </ul>
             </div>
