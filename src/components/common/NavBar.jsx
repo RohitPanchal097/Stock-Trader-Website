@@ -8,6 +8,7 @@ import styles from "./NavBar.module.css";
 import { NavLink } from "react-router";
 import { useState, useEffect } from "react";
 import { TfiMenu } from "react-icons/tfi";
+import { FaChevronDown } from "react-icons/fa";
 
 function NavScrollExample() {
   const [scrolled, setScrolled] = useState(false);
@@ -86,6 +87,12 @@ function NavScrollExample() {
                 onClick={() => toggleDropdown("services")}
               >
                 Services
+                <FaChevronDown
+                  className={`${styles.dropdownIcon} ${
+                    activeDropdown === "services" ? styles.rotateIcon : ""
+                  }`}
+                  size={12}
+                />
               </span>
               <div className={styles.submenu}>
                 <NavLink
@@ -148,6 +155,12 @@ function NavScrollExample() {
                 onClick={() => toggleDropdown("more")}
               >
                 More
+                <FaChevronDown
+                  className={`${styles.dropdownIcon} ${
+                    activeDropdown === "more" ? styles.rotateIcon : ""
+                  }`}
+                  size={12}
+                />
               </span>
               <div className={styles.submenu}>
                 <NavLink

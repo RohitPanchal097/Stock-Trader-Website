@@ -85,20 +85,29 @@
   }
 }
 
+/* Hide topbar on mobile */
+@media (max-width: 991px) {
+  .topbarWrapper {
+    display: none;
+  }
+
+  :global(body) {
+    padding-top: 0; /* Remove padding */
+  }
+}
+
 @media (max-width: 480px) {
   .contactLink span,
   .sebiInfo span {
     font-size: 0.9rem;
   }
+
+  :global(body) {
+    padding-top: 0; /* Remove padding */
+  }
 }
 
 /* Update the body padding to account for both bars */
 :global(body) {
-  padding-top: 125px; /* 45px (Topbar) + 80px (Navbar) */
-}
-
-@media (max-width: 480px) {
-  :global(body) {
-    padding-top: 115px; /* 45px (Topbar) + 70px (Navbar at mobile) */
-  }
+  padding-top: 0; /* Remove padding */
 }

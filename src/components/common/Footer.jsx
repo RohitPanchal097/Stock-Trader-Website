@@ -16,10 +16,10 @@ import styles from './Footer.module.css';
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white py-8 px-4 cursor-default w-full">
-      <div className="max-w-7xl mx-auto">
+    <footer className="bg-black text-white py-8 px-4 cursor-default w-full ">
+      <div className="max-w-7xl mx-auto mt-5">
         {/* Top Section */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-14">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-14 ">
           {/* Social Media Section */}
           <div className="flex flex-col gap-2 flex-wrap md:col-span-1">
             <h3 className={`text-base font-bold mb-3 text-left ${styles.socialMediaHeading}`}>

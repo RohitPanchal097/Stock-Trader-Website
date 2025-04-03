@@ -1,9 +1,14 @@
 @import "tailwindcss";
 
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
 }
 
 /* Remove horizontal lines between sections */
@@ -21,6 +26,25 @@ hr {
   display: none !important;
 }
 
+.flex-fill {
+  flex: 1 1 auto;
+  background-color: #000000;
+  margin-top: 125px; /* Exactly matches Topbar (45px) + Navbar (80px) */
+  min-height: calc(100vh - 125px);
+}
+
+.d-flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
 /* html, body {
     height: 100%;
     margin: 0;
@@ -32,10 +56,6 @@ hr {
   
   .flex-column {
     flex-direction: column;
-  }
-  
-  .flex-fill {
-    flex: 1;
   }
   
   .min-vh-100 {

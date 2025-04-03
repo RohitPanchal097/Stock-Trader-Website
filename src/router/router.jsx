@@ -11,7 +11,7 @@ import ComplianceContainer from "../pages/complience/ComplianceContainer";
 import ContactUs from "../pages/contactUs/ContactUs";
 import More from "../pages/More/More";
 import Disclaimer from "../pages/More/Disclaimer";
-import Pricing from "../pages/More/Pricing";
+import Pricing from "../components/common/Pricing";
 import InvestorCharter from "../pages/More/InvestorCharter";
 import ComplaintBoard from "../pages/More/ComplaintBoard";
 import RefundPolicy from "../pages/More/RefundPolicy";

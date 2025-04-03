@@ -2,7 +2,7 @@ import React from "react";
 import { Container, Navbar } from "react-bootstrap";
 import { FaPhone, FaEnvelope } from "react-icons/fa";
 import styles from "./Topbar.module.css";
-
+import sebiLogoImage from "../../assets/Sebi-logo.svg";
 const Topbar = () => {
   return (
     <div className={styles.topbarWrapper}>
@@ -22,7 +22,7 @@ const Topbar = () => {
         </div>
         <div className={styles.sebiInfo}>
           <img
-            src="/sebi-logo.png"
+            src={sebiLogoImage}
             alt="SEBI Logo"
             className={styles.sebiLogo}
           />
