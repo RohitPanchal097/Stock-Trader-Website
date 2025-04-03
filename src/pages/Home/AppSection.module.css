@@ -1,13 +1,8 @@
 .appSection {
-<<<<<<< Updated upstream
   background-color: black;
   padding: 3rem 0;
   margin-bottom: 0;
   border-bottom: none;
-=======
-  background-color: #000;
-  padding: 3rem 0;
->>>>>>> Stashed changes
 }
 
 .container {
@@ -218,7 +213,6 @@
   text-decoration: none;
 }
 
-<<<<<<< Updated upstream
 .storeContainer {
   display: flex;
   flex-direction: row;
@@ -245,5 +239,3 @@
   height: auto;
   
 } 
-=======
->>>>>>> Stashed changes
