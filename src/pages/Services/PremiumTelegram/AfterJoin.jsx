@@ -1,11 +1,17 @@
 import React from 'react'
+import { motion } from 'framer-motion'
 import styles from './AfterJoin.module.css'
 
 const AfterJoin = () => {
   return (
     <>
       <section className={styles.section}>
-        <div className={styles.container}>
+        <motion.div
+          className={styles.container}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, ease: 'easeOut' }}
+        >
           <h2 className={styles.title}>AFTER JOINING THIS GROUP, YOU WILL BE ABLE TO:</h2>
           
           <div className={styles.featuresGrid}>
@@ -39,7 +45,7 @@ const AfterJoin = () => {
               </div>
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
     </>
   )

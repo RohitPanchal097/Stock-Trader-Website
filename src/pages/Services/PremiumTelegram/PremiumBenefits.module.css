@@ -16,7 +16,7 @@
 }
 
 .title {
-  font-size: 2.5rem;
+  font-size: 3rem;
   margin-bottom: 1rem;
   color: #ffffff;
   font-weight: 700;
@@ -152,7 +152,7 @@
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .container {
-    padding: 3rem 1.5rem;
+    padding: 2.5rem 1.5rem;
   }
   
   .title {
@@ -162,5 +162,11 @@
   .cardsContainer {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+    padding-top: 5px;
+    margin-bottom: 1rem;
   }
 }

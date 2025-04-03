@@ -26,7 +26,7 @@
   z-index: 2;
 }
 
-.title {
+/* .title {
   font-size: 2.8rem;
   font-weight: 700;
   background: linear-gradient(90deg, #fff, #00ff66);
@@ -35,7 +35,28 @@
   color: transparent;
   margin-bottom: 1.5rem;
   line-height: 1.2;
-} 
+}  */
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+}
+
+.title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #77ff6b, #0af357);
+  border-radius: 2px;
+}
 
 .subtitle {
   font-size: 1.1rem;
@@ -158,6 +179,7 @@
   
   .title {
     font-size: 2.2rem;
+    text-align: center; 
   }
   
   .subtitle {
