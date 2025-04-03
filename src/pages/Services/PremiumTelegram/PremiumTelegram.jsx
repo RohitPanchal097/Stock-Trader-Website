@@ -1,5 +1,5 @@
 import React from 'react'
-import HomeSection from './HomeSection'
+import PremiumHomeSection from './PremiumHomeSection'
 import PremiumFeatures from './PremiumFeatures'
 import PremiumBenefits from './PremiumBenefits'
 import SubscriptionPlans from './SubscriptionPlans'
@@ -13,7 +13,7 @@ import AboutMentor from '../../../components/common/AboutMentor'
 const PremiumTelegram = () => {
   return (
     <>
-      <HomeSection />
+      <PremiumHomeSection />
       <PremiumFeatures />
       <PremiumBenefits />
       <SubscriptionPlans />

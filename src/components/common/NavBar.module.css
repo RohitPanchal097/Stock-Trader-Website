@@ -34,7 +34,7 @@
   display: flex;
   gap: 8px;
   color: #e0e0e0 !important;
-  background-color: rgb(28, 25, 25)!important;
+  background-color: rgb(28, 25, 25) !important;
   padding: 6px 8px;
   border-radius: 25px;
   margin: 0 15px 0 30px;
@@ -382,11 +382,7 @@
     padding: 0;
     background-color: #000000 !important;
     width: 100% !important;
-    max-height: calc(100vh - 90px);
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
-    scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+    height: calc(100vh - 90px) !important;
     display: flex;
     flex-direction: column;
   }
@@ -406,6 +402,8 @@
 
   .navbarCollapse.show {
     background-color: #000000 !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
   }
 
   .navItem,
@@ -421,6 +419,9 @@
     width: 100% !important;
     flex-direction: column !important;
     gap: 0;
+    overflow-y: auto;
+    flex: 1;
+    padding-bottom: 100px; /* Space for Join Telegram button */
   }
 
   .navLinks .navLink {
@@ -466,10 +467,14 @@
     box-shadow: none;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     display: none;
+    max-height: none !important;
+    overflow-y: visible !important;
   }
 
   .dropdownMenu.show {
     display: block;
+    height: auto !important;
+    max-height: none !important;
   }
 
   .dropdownMenu::before {
@@ -485,8 +490,8 @@
     justify-content: center !important;
     background-color: #000000 !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    position: sticky;
-    bottom: 0;
+    position: relative !important;
+    bottom: auto !important;
     z-index: 1001;
   }
 
@@ -551,7 +556,8 @@
 
   .navbarCollapse {
     top: 80px;
-    max-height: calc(100vh - 80px);
+    height: calc(100vh - 80px) !important;
+    padding-bottom: 80px !important;
   }
 
   .logo {
@@ -581,6 +587,15 @@
   .toggleIcon {
     font-size: 24px;
   }
+
+  .dropdownMenu.show {
+    overflow-y: visible !important;
+    max-height: none !important;
+  }
+
+  .navLinks {
+    padding-bottom: 80px !important;
+  }
 }
 
 [class*="menuItem"] {
@@ -599,4 +614,47 @@
 
 .rotateIcon {
   transform: rotate(180deg);
+}
+
+/* Add these new styles at the end of the file */
+.dropdownMenu .dropdownItem {
+  padding: 12px 16px !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  line-height: 1.4 !important;
+}
+
+/* Update Join Telegram styles */
+.joinTelegram {
+  position: fixed !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  background-color: #000000 !important;
+  padding: 15px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+  width: 100% !important;
+  z-index: 1002 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.joinTelegram button {
+  width: 90% !important;
+  max-width: 400px !important;
+  padding: 12px 24px !important;
+  border-radius: 25px !important;
+  background-color: transparent !important;
+  border: 2px solid #4caf50 !important;
+  color: #4caf50 !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+.joinTelegram button:hover {
+  background-color: #4caf50 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.2) !important;
 }

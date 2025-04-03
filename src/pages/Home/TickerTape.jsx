@@ -22,7 +22,7 @@ const TickerTape = () => {
       ],
       "showSymbolLogo": true,
       "colorTheme": "dark",
-      "isTransparent": false,
+      "isTransparent": true,
       "displayMode": "regular",
       "locale": "en",
       "height": "44",
