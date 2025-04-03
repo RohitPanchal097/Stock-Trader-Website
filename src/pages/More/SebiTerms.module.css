@@ -1,5 +1,5 @@
 .container {
-  background-color: var(--dark-100);
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
   /* min-height: 100vh; */
   padding: 2rem 0;
   position: relative;
@@ -15,7 +15,7 @@
   right: -50%;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle, var(--primary-light) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(0, 188, 212, 0.05) 0%, transparent 70%);
   opacity: 0.1;
   animation: pulse 15s infinite;
 }
@@ -27,7 +27,7 @@
   left: -50%;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle, var(--accent-light) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(77, 208, 225, 0.05) 0%, transparent 70%);
   opacity: 0.1;
   animation: pulse 20s infinite reverse;
 }
@@ -49,21 +49,21 @@
 .title {
   font-size: 3rem;
   font-weight: 800;
-  color: var(--text-primary);
+  color: #f0f2f5;
   margin-bottom: 1rem;
-  background: linear-gradient(to right, var(--primary), var(--accent));
+  background: linear-gradient(to right, #00bcd4, #4dd0e1);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  font-family: var(--font-heading);
+  font-family: 'Poppins', sans-serif;
 }
 
 .ornament {
   width: 60px;
   height: 4px;
-  background: linear-gradient(to right, var(--primary), var(--accent));
+  background: linear-gradient(to right, #00bcd4, #4dd0e1);
   margin: 1rem auto;
-  border-radius: var(--radius-sm);
-  box-shadow: 0 0 15px var(--primary);
+  border-radius: 4px;
+  box-shadow: 0 0 15px #00bcd4;
 }
 
 .content {
@@ -75,19 +75,20 @@
 }
 
 .section {
-  background: linear-gradient(135deg, var(--dark-200), var(--dark-300));
-  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #121212, #1d1d1d);
+  border-radius: 12px;
   padding: 2rem;
   margin-bottom: 2rem;
-  box-shadow: var(--shadow-card);
-  border: 1px solid var(--dark-400);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25), 0 6px 6px rgba(0, 0, 0, 0.23);
+  border: 1px solid #1e1e1e;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   animation: fadeInUp 1s ease-out;
 }
 
 .section:hover {
   transform: translateY(-5px);
-  box-shadow: var(--shadow-hover);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.25);
+  border-color: #2a2a2a;
 }
 
 .list {
@@ -101,31 +102,31 @@
   align-items: flex-start;
   padding: 1rem;
   margin-bottom: 1rem;
-  background: var(--dark-300);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--dark-400);
+  background: #1e1e1e;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-  color: var(--text-secondary);
+  color: #b0b8c4;
 }
 
 .listItem:hover {
   transform: translateX(5px);
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
 }
 
 .checkmark {
   flex-shrink: 0;
   width: 24px;
   height: 24px;
-  background: var(--success);
+  background: #00bcd4;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-right: 1rem;
-  color: var(--dark-100);
+  color: #0a0a0a;
   font-weight: bold;
-  box-shadow: 0 0 10px var(--success);
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.5);
 }
 
 .downloadButton {
@@ -133,9 +134,9 @@
   align-items: center;
   justify-content: flex-start;
   padding: 0.75rem 1.5rem;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
-  color: var(--dark-100);
-  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #00bcd4, #4dd0e1);
+  color: #0a0a0a;
+  border-radius: 8px;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.3s ease;
@@ -151,7 +152,7 @@
 
 .downloadButton:hover {
   transform: translateY(-3px) scale(1.03);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15), 0 0 15px rgba(var(--primary-rgb), 0.5);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15), 0 0 15px rgba(0, 188, 212, 0.5);
   color: #ffffff;
   text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
 }
@@ -176,6 +177,7 @@
 .section p{
     font-size: 1.3rem;
     text-align: left;
+    color: #f0f2f5;
 }
 
 @keyframes pulse {
