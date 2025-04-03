@@ -12,7 +12,7 @@ import {
 
 import AppStoreImg from "../../assets/App-Store.png";
 import GoogleStoreImg from "../../assets/Google-Play.png";
-import styles from './Footer.module.css';
+import styles from "./Footer.module.css";
 
 const Footer = () => {
   return (
@@ -22,29 +22,53 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-14 ">
           {/* Social Media Section */}
           <div className="flex flex-col gap-2 flex-wrap md:col-span-1">
-            <h3 className={`text-base font-bold mb-3 text-left ${styles.socialMediaHeading}`}>
+            <h3
+              className={`text-base font-bold mb-3 text-left ${styles.socialMediaHeading}`}
+            >
               Follow us on social media
             </h3>
             <div className="flex gap-3 cursor-pointer flex-wrap">
-              <a href="https://www.youtube.com/@dilsetrader" target="blank" className="p-2 border rounded-md  shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://www.youtube.com/@dilsetrader"
+                target="blank"
+                className="p-2 border rounded-md  shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaYoutube size={20} />
               </a>
-              <a href="https://t.me/dilsetrader7" className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://t.me/dilsetrader7"
+                className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaTelegramPlane size={20} />
               </a>
-              <a href="https://x.com/ChhabraGokul" className="p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://x.com/ChhabraGokul"
+                className="p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaTwitter size={20} />
               </a>
-              <a href="https://www.instagram.com/dilsetrader.official/#" className="p-2 border rounded-md  shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://www.instagram.com/dilsetrader.official/#"
+                className="p-2 border rounded-md  shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaInstagram size={20} />
               </a>
-              <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" className="p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx"
+                className="p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaGooglePlay size={20} />
               </a>
-              <a href="https://www.linkedin.com/in/gokulchhabra/" className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://www.linkedin.com/in/gokulchhabra/"
+                className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaLinkedin size={20} />
               </a>
-              <a href="https://api.whatsapp.com/send/?phone=919997771334&text&type=phone_number&app_absent=0 vv" className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white">
+              <a
+                href="https://api.whatsapp.com/send/?phone=919997771334&text&type=phone_number&app_absent=0 vv"
+                className="p-2 border rounded-md p-2 border rounded-md shadow-inner hover:shadow-neutral-50 hover:scale-125 transition duration-300 text-white active:text-white focus:text-white visited:text-white"
+              >
                 <FaWhatsapp size={20} />
               </a>
             </div>
@@ -53,11 +77,11 @@ const Footer = () => {
             <div className="contactUs p-6 rounded-lg text-white w-full my-4 flex flex-col gap-2">
               <h3 className="text-lg font-bold mb-4">Contact Us</h3>
               <div className="">
-                <div className="flex items-center space-x-2 gap-3 cursor-pointer hover:text-[#6aff41]">
+                <div className="flex items-center space-x-2 gap-3 cursor-pointer ">
                   <FaEnvelope size={20} />
                   <a
                     href="mailto:support@dilsetrader.in"
-                    className=" text-white no-underline hover:text-green-500 "
+                    className=" text-white no-underline  "
                   >
                     support@dilsetrader.in
                   </a>
@@ -68,12 +92,12 @@ const Footer = () => {
                     WhatsApp Chat:
                   </span>
 
-                  <div className="flex items-around space-x-2 gap-3 cursor-pointer hover:text-[#6aff41]">
+                  <div className="flex items-around space-x-2 gap-3 cursor-pointer ">
                     <FaWhatsapp size={20} />
                     <div className="flex items-center space-x-2">
                       <a
                         href="https://wa.me/919997771334"
-                        className="text-white no-underline hover:text-green-500"
+                        className="text-white no-underline "
                       >
                         +91 9997771334
                       </a>
@@ -86,12 +110,12 @@ const Footer = () => {
                     Enquiries
                   </span>
 
-                  <div className="flex items-around space-x-2 gap-3 hover:text-[#6aff41]">
+                  <div className="flex items-around space-x-2 gap-3 ">
                     <FaPhone size={20} />
                     <div className="flex items-center space-x-2 cursor-pointer ">
                       <a
                         href="https://wa.me/919997771334"
-                        className="text-white no-underline hover:text-[#6aff41"
+                        className="text-white no-underline "
                       >
                         +91 9997771334
                       </a>
@@ -110,25 +134,25 @@ const Footer = () => {
                 Quick Links
               </h3>
               <ul className="space-y-2 text-[#777777] cursor-pointer font-bold mt-2 list-none p-0">
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Home
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[##fff] space-y-2 mt-3">
                   About Us
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Services
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Research Reports
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Compliance
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Disclaimer
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Contact Us
                 </li>
               </ul>
@@ -136,29 +160,29 @@ const Footer = () => {
 
             {/* Policies Section */}
             <div className="flex flex-col gap-2">
-              <h3 className="font-bold mb-3 cursor-pointer hover:text-[#6aff41] text-left">
+              <h3 className="font-bold mb-3 cursor-pointer hover:text-[#fff] text-left">
                 Policies and Compliance
               </h3>
               <ul className="space-y-2 cursor-pointer font-bold text-[#777777] list-none p-0">
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   SEBI Circular Link
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Refund Policy
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Privacy Policy
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Terms and Conditions
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Customer Grievancesm
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Compliance Audit
                 </li>
-                <li className="cursor-pointer hover:text-[#6aff41] space-y-2 mt-3">
+                <li className="cursor-pointer hover:text-[#fff] space-y-2 mt-3">
                   Report Link
                 </li>
               </ul>
@@ -168,15 +192,17 @@ const Footer = () => {
           {/* QR Code Section */}
           <div className="flex flex-col gap-2 items-start md:items-center md:col-span-1">
             <h3 className="text-xl font-bold mb-2 text-left md:text-center">
-              Experience <span className="text-[#6aff41]">Trading</span> On The
-              Go!
+              Experience Trading On The Go!
             </h3>
-            <p className="text-sm mb-4 p-4 text-[#6aff41] font-bold text-left md:text-center">
+            <p className="text-sm mb-4 p-4 font-bold text-left md:text-center">
               Get real-time market insights & trade with ease.
             </p>
             <div className={styles.storeContainer}>
               <div className={styles.storeButton}>
-                <a href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx" target="_blank">
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.rpy.dilsetkwztwx"
+                  target="_blank"
+                >
                   <img
                     src={GoogleStoreImg}
                     alt="Get it on Google Play"
@@ -185,7 +211,10 @@ const Footer = () => {
                 </a>
               </div>
               <div className={styles.storeButton}>
-                <a href="https://apps.apple.com/us/app/dil-se-trader/id6478790800" target="_blank">
+                <a
+                  href="https://apps.apple.com/us/app/dil-se-trader/id6478790800"
+                  target="_blank"
+                >
                   <img
                     src={AppStoreImg}
                     alt="Download on the App Store"
