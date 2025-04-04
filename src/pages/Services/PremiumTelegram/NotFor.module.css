@@ -1,260 +1,272 @@
 .section {
-    background-color: #050505;
-    padding: 4rem 0 6rem 0;
-    position: relative;
-    overflow: hidden;
-    font-family: "Plus Jakarta Sans", sans-serif;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+  padding: 4rem 0 6rem 0;
+  position: relative;
+  overflow: hidden;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Background grid effect for modern look */
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+      circle at 20% 20%,
+      rgba(0, 123, 255, 0.05) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(0, 86, 255, 0.05) 0%,
+      transparent 50%
+    );
+  opacity: 0.5;
+}
+
+.container {
+  width: 100%;
+  max-width: 1700px;
+  margin: 0 auto;
+  padding: 0 3rem;
+  position: relative;
+  z-index: 10;
+}
+
+.heading {
+  font-size: 3.2rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 4rem;
+  background: linear-gradient(90deg, #ffffff, #00b4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-transform: none;
+  position: relative;
+  padding-bottom: 1.2rem;
+  letter-spacing: -0.5px;
+}
+
+.heading::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #0066ff, #00b4ff);
+  border-radius: 2px;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  perspective: 1000px;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 300px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  border: 1px solid rgba(0, 123, 255, 0.15);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1),
+    0 0 0 1px rgba(0, 123, 255, 0.1) inset,
+    0 0 15px rgba(0, 123, 255, 0.15) inset;
+  transform-style: preserve-3d;
+  transform: translateZ(0);
+}
+
+/* Highlight effect */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent,
+    rgba(0, 123, 255, 0.1),
+    transparent
+  );
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Bottom border */
+.card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 123, 255, 0),
+    rgba(0, 123, 255, 0.8) 50%,
+    rgba(0, 123, 255, 0)
+  );
+  opacity: 0.4;
+  transition: all 0.5s ease;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 123, 255, 0.2),
+    0 0 20px rgba(0, 123, 255, 0.2);
+  border-color: rgba(0, 123, 255, 0.3);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:hover::after {
+  height: 6px;
+  opacity: 1;
+  box-shadow: 0 0 20px 5px rgba(0, 123, 255, 0.4);
+}
+
+.cardText {
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.4rem;
+  margin: 0;
+  line-height: 1.5;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 2;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.card:hover .cardText {
+  transform: translateZ(20px);
+  text-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+}
+
+/* Modern floating shapes in the background */
+.section::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 123, 255, 0.1), transparent 70%);
+  filter: blur(60px);
+  animation: float 20s infinite alternate ease-in-out;
+  z-index: 1;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0);
   }
-  
-  /* Background grid effect for modern look */
-  .section::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: radial-gradient(rgba(0, 255, 102, 0.1) 1px, transparent 1px);
-    background-size: 30px 30px;
-    opacity: 0.3;
+  50% {
+    transform: translate(-50px, 30px);
   }
-  
-  .container {
-    width: 100%;
-    max-width: 1700px;
-    margin: 0 auto;
-    padding: 0 3rem;
-    position: relative;
-    z-index: 10;
+  100% {
+    transform: translate(50px, -20px);
   }
-  
-  .heading {
-    font-size: 3.2rem;
-    font-weight: 800;
-    text-align: center;
-    margin-bottom: 4rem;
-    color: #ffffff;
-    text-transform: none;
-    position: relative;
-    padding-bottom: 1.2rem;
-    letter-spacing: -0.5px;
-  }
-  
-  .heading::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 80px;
-    height: 4px;
-    background-color: #5ef399;
-    border-radius: 2px;
-  }
-  
+}
+
+/* Add responsive styles */
+@media (max-width: 1200px) {
   .cardContainer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 2rem;
-    perspective: 1000px;
+    gap: 1.5rem;
   }
-  
+}
+
+@media (max-width: 1024px) {
+  .heading {
+    font-size: 2.6rem;
+  }
+
+  .heading::after {
+    width: 60px;
+  }
+
+  .cardContainer {
+    gap: 1.2rem;
+  }
+
   .card {
-    background: rgba(10, 15, 10, 0.6);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-radius: 18px;
-    padding: 2.5rem 2rem;
-    width: 100%;
-    max-width: 300px;
-    min-height: 160px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
-    border: 1px solid rgba(0, 255, 102, 0.15);
-    position: relative;
-    overflow: hidden;
-    box-shadow: 
-      0 10px 30px rgba(0, 0, 0, 0.5),
-      0 0 0 1px rgba(0, 255, 102, 0.1) inset,
-      0 0 15px rgba(0, 255, 102, 0.15) inset;
-    transform-style: preserve-3d;
-    transform: translateZ(0);
+    max-width: 260px;
+    min-height: 140px;
+    padding: 2rem 1.5rem;
   }
-  
-  /* Highlight effect */
-  .card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      115deg,
-      transparent,
-      rgba(0, 255, 102, 0.1),
-      transparent
-    );
-    z-index: 1;
-    opacity: 0;
-    transition: opacity 0.5s ease;
-  }
-  
-  /* Bottom border */
-  .card::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(90deg, 
-      rgba(0, 255, 102, 0),
-      rgba(0, 255, 102, 0.8) 50%,
-      rgba(0, 255, 102, 0)
-    );
-    opacity: 0.4;
-    transition: all 0.5s ease;
-  }
-  
-  .card:hover {
-    transform: translateY(-12px) scale(1.03);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(0, 255, 102, 0.2);
-    border-color: rgba(0, 255, 102, 0.3);
-  }
-  
-  .card:hover::before {
-    opacity: 1;
-  }
-  
-  .card:hover::after {
-    height: 6px;
-    opacity: 1;
-    box-shadow: 0 0 20px 5px rgba(0, 255, 102, 0.4);
-  }
-  
+
   .cardText {
-    color: #ffffff;
-    text-align: center;
-    font-size: 1.4rem;
-    margin: 0;
-    line-height: 1.5;
-    transition: all 0.4s ease;
-    position: relative;
-    z-index: 2;
-    font-weight: 600;
-    letter-spacing: 0.5px;
+    font-size: 1.2rem;
   }
-  
-  .card:hover .cardText {
-    transform: translateZ(20px);
-    text-shadow: 0 0 15px rgba(0, 255, 102, 0.5);
-    /* color: #5ef399; */
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.5rem;
   }
-  
-  /* Modern floating shapes in the background */
-  .section::after {
-    content: "";
-    position: absolute;
-    top: 10%;
-    right: 10%;
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(0, 255, 102, 0.1), transparent 70%);
-    filter: blur(60px);
-    animation: float 20s infinite alternate ease-in-out;
-    z-index: 1;
+
+  .heading {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
   }
-  
-  @keyframes float {
-    0% {
-      transform: translate(0, 0);
-    }
-    50% {
-      transform: translate(-50px, 30px);
-    }
-    100% {
-      transform: translate(50px, -20px);
-    }
+
+  .heading::after {
+    width: 50px;
   }
-  
-  /* Add responsive styles */
-  @media (max-width: 1200px) {
-    .cardContainer {
-      gap: 1.5rem;
-    }
+
+  .cardContainer {
+    gap: 1rem;
   }
-  
-  @media (max-width: 1024px) {
-    .heading {
-      font-size: 2.6rem;
-    }
-    
-    .heading::after {
-      width: 60px;
-    }
-    
-    .cardContainer {
-      gap: 1.2rem;
-    }
-    
-    .card {
-      max-width: 260px;
-      min-height: 140px;
-      padding: 2rem 1.5rem;
-    }
-    
-    .cardText {
-      font-size: 1.2rem;
-    }
+
+  .card {
+    max-width: calc(50% - 1rem);
+    min-height: 130px;
   }
-  
-  @media (max-width: 768px) {
-    .container {
-      padding: 0 1.5rem;
-    }
-    
-    .heading {
-      font-size: 2.2rem;
-      margin-bottom: 3rem;
-    }
-    
-    .heading::after {
-      width: 50px;
-    }
-    
-    .cardContainer {
-      gap: 1rem;
-    }
-    
-    .card {
-      max-width: calc(50% - 1rem);
-      min-height: 130px;
-    }
-    
-    .card:hover {
-      transform: translateY(-10px) scale(1.03);
-    }
+
+  .card:hover {
+    transform: translateY(-10px) scale(1.03);
   }
-  
-  @media (max-width: 480px) {
-    .heading {
-      font-size: 1.9rem;
-    }
-    
-    .heading::after {
-      width: 40px;
-      height: 3px;
-    }
-    
-    .card {
-      max-width: 100%;
-      padding: 1.8rem 1.5rem;
-    }
-    
-    .cardText {
-      font-size: 1.1rem;
-    }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 1.9rem;
   }
+
+  .heading::after {
+    width: 40px;
+    height: 3px;
+  }
+
+  .card {
+    max-width: 100%;
+    padding: 1.8rem 1.5rem;
+  }
+
+  .cardText {
+    font-size: 1.1rem;
+  }
+}

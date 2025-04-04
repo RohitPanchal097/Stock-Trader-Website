@@ -18,7 +18,7 @@ const McxCommodity = () => {
       <McxFeatures />
       <McxBenefits />
       <AppSection />
-      <AboutMentor />
+      <AboutMentor theme="mcx" />
       <MCXJoin />
       <Faqs faqs={McxFaqsData} />
     </div>

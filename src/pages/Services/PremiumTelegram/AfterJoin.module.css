@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 
 .section {
-  background-color: #000000;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
   /* min-height: 100vh; */
   display: flex;
   justify-content: center;
@@ -20,13 +20,16 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.05) 1px,
-      transparent 1px
+  background: radial-gradient(
+      circle at 20% 20%,
+      rgba(0, 123, 255, 0.05) 0%,
+      transparent 50%
     ),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-  background-size: 50px 50px;
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(0, 86, 255, 0.05) 0%,
+      transparent 50%
+    );
   opacity: 0.5;
 }
 
@@ -37,11 +40,11 @@
   position: relative;
   z-index: 10;
   border-radius: 20px;
-  background-color: rgba(14, 14, 14, 0.6);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  /* background: rgba(0, 0, 0, 0.3); */
+  /* box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1); */
   padding: 3rem;
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  /* backdrop-filter: blur(10px); */
+  /* border: 1px solid rgba(0, 123, 255, 0.1); */
 }
 
 .title {
@@ -49,8 +52,10 @@
   font-weight: 700;
   margin-bottom: 3rem;
   text-align: center;
-  color: #ffffff;
-  text-shadow: 0 0 20px rgba(0, 255, 102, 0.3);
+  background: linear-gradient(90deg, #ffffff, #00b4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
   position: relative;
   padding-bottom: 1rem;
 }
@@ -63,8 +68,9 @@
   transform: translateX(-50%);
   width: 80px;
   height: 4px;
-  background-color: #00ff66;
+  background: linear-gradient(90deg, #0066ff, #00b4ff);
   border-radius: 2px;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
 }
 
 .featuresGrid {
@@ -89,15 +95,17 @@
   display: flex;
   align-items: center;
   gap: 0.8rem;
-  font-size: 1.1rem;
-  transition: transform 0.3s ease;
   font-size: 1.5rem;
+  transition: all 0.3s ease;
   cursor: pointer;
   position: relative;
+  color: rgba(255, 255, 255, 0.9);
 }
 
-.feature:hover, .feature:active, .feature:focus {
+.feature:hover {
   transform: translateX(5px);
+  color: #00b4ff;
+  text-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
 }
 
 .checkIcon {
@@ -107,10 +115,16 @@
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: linear-gradient(45deg, #00ff66, #00cc52);
+  background: linear-gradient(135deg, #0066ff 0%, #00b4ff 100%);
   color: #000;
   font-weight: bold;
-  box-shadow: 0 0 15px rgba(0, 255, 102, 0.5);
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.feature:hover .checkIcon {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.7);
 }
 
 .instruction {
@@ -131,15 +145,15 @@
     grid-template-columns: 1fr;
     padding: 0 1rem;
   }
-  
+
   .column {
     padding-left: 1rem;
   }
-  
+
   .container {
     padding: 2rem 1rem;
   }
-  
+
   .title {
     font-size: 2rem;
     margin-bottom: 2rem;
@@ -147,8 +161,8 @@
 
   .feature {
     font-size: 1.2rem;
-    transform: translateX(0);    
-    -webkit-tap-highlight-color: rgba(0,0,0,0);
+    transform: translateX(0);
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
   }
 
   .feature:active {
@@ -166,7 +180,7 @@
   .container {
     padding: 1.5rem 1rem;
   }
-  
+
   .title {
     font-size: 1.8rem;
     margin-bottom: 1.5rem;
@@ -196,11 +210,11 @@
   .container {
     padding: 2.5rem;
   }
-  
+
   .featuresGrid {
     gap: 1.5rem;
   }
-  
+
   .feature {
     font-size: 1.3rem;
   }

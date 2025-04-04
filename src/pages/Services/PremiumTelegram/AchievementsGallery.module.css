@@ -1,23 +1,49 @@
 .section {
   padding: 5rem 5rem;
-  background-color: #000000;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
   overflow: hidden;
   margin: 0;
+  position: relative;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+      circle at 20% 20%,
+      rgba(0, 123, 255, 0.05) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(0, 86, 255, 0.05) 0%,
+      transparent 50%
+    );
+  opacity: 0.5;
 }
 
 .headingContainer {
   text-align: center;
   margin-bottom: 3rem;
+  position: relative;
+  z-index: 1;
 }
 
 .heading {
-  color: white;
+  color: transparent;
   font-size: 3.5rem;
   font-weight: 700;
   position: relative;
   display: inline-block;
   margin: 0 auto;
   padding-bottom: 10px;
+  background: linear-gradient(90deg, #ffffff, #00b4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
 
 .headingUnderline {
@@ -27,22 +53,30 @@
   transform: translateX(-50%);
   width: 80px;
   height: 4px;
-  background-color: #00FF66;
+  background: linear-gradient(90deg, #0066ff, #00b4ff);
   display: block;
   margin-top: 8px;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
 }
 
 .card {
   width: 100%;
   height: 100%;
   border-radius: 0;
-  box-shadow: none;
+  box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1);
   overflow: hidden;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0;
+  border: 1px solid rgba(0, 123, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 15px 30px rgba(0, 123, 255, 0.2);
+  border-color: rgba(0, 123, 255, 0.3);
 }
 
 .card img {
@@ -126,6 +160,7 @@
   filter: grayscale(0);
   z-index: 10;
   transform: scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 123, 255, 0.2);
 }
 
 .sliderReversed .item {
@@ -146,7 +181,7 @@
   .section {
     padding: 4rem 3rem;
   }
-  
+
   .heading {
     font-size: 3rem;
   }
@@ -156,11 +191,11 @@
   .section {
     padding: 3rem 24px;
   }
-  
+
   .heading {
     font-size: 2.5rem;
   }
-  
+
   .headingUnderline {
     width: 60px;
     height: 3px;
@@ -171,16 +206,16 @@
   .section {
     padding: 2rem 24px;
   }
-  
+
   .heading {
     font-size: 2rem;
   }
-  
+
   .headingUnderline {
     width: 50px;
     height: 3px;
   }
-  
+
   .headingContainer {
     margin-bottom: 2rem;
   }
