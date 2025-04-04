@@ -1,54 +1,86 @@
-import React from 'react';
-import AboutMentor from '../../components/common/AboutMentor';
-import GsirImage from '../../assets/gokulSir.png';
-const MentorIntro = () => {
+import React from "react";
+import GsirImage from "../../assets/gokulSir.png";
+import styles from "../Home/HeroSection.module.css"; // Import CSS module
+
+export default function MentorIntroProto() {
   return (
-    <div>
-      
-      <div className="achievement flex flex-column items-center justify-around my-4">
-          <h1 className="text-5xl font-bold text-white">Essential facts</h1>
-          <p className="text-xl text-gray-300">Bringing knowledge to everyone, everywhere.</p>
+    <>
+      <div className="achievement flex flex-col items-center justify-around my-4">
+        <h1 className="text-4xl sm:text-5xl font-bold text-white text-center">
+          Essential facts
+        </h1>
+        <p className="text-lg sm:text-xl text-gray-300 text-center">
+          Bringing knowledge to everyone, everywhere.
+        </p>
       </div>
 
-      {/* container */}
-      <div className=" text-white px-4 sm:px-6 lg:px-8 box-border">
-       <div className="max-w-4xl  mx-auto text-center h-120 relative">
-       
-        <div className="mt-10 bg-gradient-to-tl from-gray-900 to-gray-500 p-0.5 rounded-4xl">
-          <div className="bg-gradient-to-br from-[#0e0f12] to-gray-900 min-h-110 rounded-4xl border-1 border-gray-900 border-y-gray-500 ">
-            <div className="flex flex-row md:flex-column items-center px-2">
-             
-              <div className='mx-2'>
-                <h1 className='my-2'>Gokul Chhabra</h1>
-                <h4 className="text-3xl font-extrabold sm:text-4xl">
-                    Empowering Traders, Transforming Lives
-                </h4>
-               <div className='flex flex-column items-center gap-2'>
-               <button className="bg-green-500 w-30 hover:bg-green-600 text-white font-semibold  p-3 rounded-2">
-                Try now
-                </button>
-               <a href="#" className="mt-4 text-sm text-black-400 hover:text-gray-300 no-underline decoration-gray-100">
-                Learn more &gt;
-               </a>
-               </div>
+      {/* Container */}
+      <div className="text-white px-4 sm:px-6 lg:px-8 box-border ">
+        <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center md:items-start lg:relative gap-6 border border-y-gray-500 rounded-4xl lg:relative">
+          
+          {/* Text container */}
+          <div className="flex flex-col items-start text-left w-full md:w-1/2 p-4">
+            <h1 className="my-2 text-2xl sm:text-3xl font-bold">Gokul Chhabra</h1>
+            <h4 className="text-2xl sm:text-3xl font-extrabold">
+              Empowering Traders, Transforming Lives
+            </h4>
+            <p className="w-full md:w-[80%] lg:w-[60%] text-gray-300">
+              Gokul Chhabra, a SEBI-registered Research Analyst, Angel
+              Investor, and CEO of multi-million-dollar companies, is a
+              visionary in the financial world.
+              <span className="hiddenSpan d-none">
+                Recognized as a Social Entrepreneur by Godrej, he holds an MBA
+                from MDI and a BCOM from Ramjas. With a deep passion for
+                market trends and innovation, Gokul emphasizes long-term
+                growth, integrity, and financial empowerment. Beyond trading,
+                he fosters knowledge-sharing and philanthropy, advocating for
+                financial literacy and social causes.
+              </span>
+            </p>
+            
+            {/* CTA Buttons */}
+            <div className="flex flex-col gap-4 mt-4 w-full md:w-auto">
+              <div className={styles["hero-cta"]}>
+                <a
+                  href="https://dilsetrader.com/webinar/F3tp1hdirg"
+                  className={`${styles["primary-btn"]} shadow-none`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span className={styles["btn-text"]}>Try Now</span>
+                  <span className={styles["btn-shine"]}></span>
+                </a>
               </div>
 
-             <div className='IndividualImage absolute h-[100%] z-2 -top-10 right-0'>
-             <img
-                src={GsirImage}
-                alt="Person using phone"
-                className=" object-cover  h-[100%]"
-              />
-             </div>
-              
+              {/* Learn More Link */}
+              <div className="text-gray-300">
+                <a
+                  href="#"
+                  className="text-sm no-underline group transition-all duration-300 ease-in-out hover:text-[#6aff41]"
+                  style={{ color: "#D1D5DB" }}
+                >
+                  <span className="text-gray-300 hover:text-[#6aff41]">
+                    Learn more
+                  </span>
+                  <span className="inline-block ml-1 group-hover:translate-x-1 hover:text-[#6aff41] transition-transform duration-300 ease-in-out">
+                    &gt;
+                  </span>
+                </a>
+              </div>
             </div>
           </div>
+
+          {/* Image container */}
+          <div className="w-full md:w-1/2 flex justify-center md:justify-end  -top-10 right-0 lg:absolute">
+            <img
+              src={GsirImage}
+              alt="Person using phone"
+              className="object-contain max-w-xs sm:max-w-sm md:max-w-md"
+            />
+          </div>
+
         </div>
       </div>
-    </div>
-  </div>
-   
-  )
+    </>
+  );
 }
-
-export default MentorIntro;
