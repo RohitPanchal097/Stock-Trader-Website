@@ -1,0 +1,207 @@
+.privacyContainer {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+  min-height: 100vh;
+  color: #f0f2f5;
+  line-height: 1.6;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  width: 100%;
+}
+
+.privacyContainer::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(0, 188, 212, 0.05);
+  z-index: 1;
+}
+
+.privacyContainer::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  left: -100px;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: rgba(0, 188, 212, 0.03);
+  z-index: 1;
+}
+
+.header {
+  width: 100%;
+  max-width: 800px;
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+  font-family: 'Poppins', sans-serif;
+  color: #00bcd4;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #b0b8c4;
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.registrationNumber {
+  color: #00bcd4;
+  font-weight: 600;
+}
+
+.privacyBox {
+  width: 100%;
+  max-width: 900px;
+  background-color: rgba(18, 18, 18, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 1px solid #1e1e1e;
+  padding: 30px;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.privacyTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00bcd4;
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.privacySubtitle {
+  font-size: 1.1rem;
+  color: #b0b8c4;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.ornament {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #00bcd4, #4dd0e1);
+  margin: 0 auto 30px;
+  border-radius: 4px;
+  box-shadow: 0 0 15px #00bcd4;
+}
+
+.section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: rgba(30, 30, 30, 0.5);
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #00bcd4;
+  margin-bottom: 15px;
+}
+
+.sectionContent {
+  color: #b0b8c4;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.highlight {
+  color: #00bcd4;
+  font-weight: 600;
+}
+
+.contactSection {
+  text-align: center;
+  margin-top: 30px;
+  position: relative;
+  padding: 20px;
+  background: rgba(30, 30, 30, 0.5);
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+}
+
+.contactText {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #b0b8c4;
+}
+
+.contactEmail {
+  color: #00bcd4;
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.contactEmail:hover {
+  color: #4dd0e1;
+}
+
+.contactOrnament {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #00bcd4, #4dd0e1);
+  margin: 20px auto 0;
+  border-radius: 4px;
+  box-shadow: 0 0 15px #00bcd4;
+}
+
+@media (max-width: 768px) {
+  .privacyContainer {
+    padding: 30px 15px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+  }
+  
+  .privacyBox {
+    padding: 20px;
+  }
+  
+  .privacyTitle {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .title {
+    font-size: 2rem;
+  }
+  
+  .privacyTitle {
+    font-size: 1.8rem;
+  }
+  
+  .privacySubtitle {
+    font-size: 1rem;
+  }
+} 

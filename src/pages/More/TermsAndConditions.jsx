@@ -7,16 +7,17 @@ const TermsAndConditions = () => {
     <div className={styles.termsContainer}>
       <Container fluid>
         <div className={styles.header}>
-          <h1 className={styles.title}>Terms and Conditions</h1>
-          <p className={styles.subtitle}>
-            Please read these terms carefully before using our services
-          </p>
+          <div className={styles.headerContent}>
+            <h1 className={styles.title}>Terms and Conditions</h1>
+            <div className={styles.ornament}></div>
+            <p className={styles.subtitle}>
+              Please read these terms carefully before using our services
+            </p>
+          </div>
         </div>
 
         <div className={styles.section}>
-          <h2 className={styles.sectionTitle}>
-            Member Information and Privacy
-          </h2>
+          <h2 className={styles.sectionTitle}>Member Information and Privacy</h2>
           <div className={styles.content}>
             <p>
               At Dil Se Trader, we believe in fostering a collaborative learning
@@ -29,9 +30,7 @@ const TermsAndConditions = () => {
         </div>
 
         <div className={styles.section}>
-          <h2 className={styles.sectionTitle}>
-            Member Conduct and Responsibilities
-          </h2>
+          <h2 className={styles.sectionTitle}>Member Conduct and Responsibilities</h2>
           <div className={styles.content}>
             <p>
               Any complaints from members regarding unsolicited contact from
@@ -53,9 +52,7 @@ const TermsAndConditions = () => {
         </div>
 
         <div className={styles.section}>
-          <h2 className={styles.sectionTitle}>
-            Private Groups and Confidentiality
-          </h2>
+          <h2 className={styles.sectionTitle}>Private Groups and Confidentiality</h2>
           <div className={styles.content}>
             <p>
               Any additional groups or channels created by Dil Se Trader apart
@@ -94,9 +91,7 @@ const TermsAndConditions = () => {
         </div>
 
         <div className={styles.section}>
-          <h2 className={styles.sectionTitle}>
-            External Links and Children's Policy
-          </h2>
+          <h2 className={styles.sectionTitle}>External Links and Children's Policy</h2>
           <div className={styles.content}>
             <p>
               Our site may contain links to external websites not under our
@@ -118,6 +113,7 @@ const TermsAndConditions = () => {
 
         <div className={styles.contactInfo}>
           <h2 className={styles.contactTitle}>Contact Us</h2>
+          <div className={styles.ornament}></div>
           <p className={styles.contactText}>
             For any inquiries or questions regarding these terms and conditions,
             please contact our privacy officer at support@dilsetrader.in
