@@ -12,6 +12,7 @@ import Testimonials from "../../../components/common/Testimonials";
 import AboutMentor from "../../../components/common/AboutMentor";
 import styles from "./PremiumTelegram.module.css";
 
+
 const PremiumTelegram = () => {
   return (
     <div className={styles.container}>
@@ -23,8 +24,8 @@ const PremiumTelegram = () => {
       <NotFor />
       <AchievementsGallery />
       <ThisIsFor />
-      <Achievements />
-      <Testimonials />
+      <Achievements theme="premium" />
+      <Testimonials theme="premium" />
       <AboutMentor theme="premium" />
     </div>
   );

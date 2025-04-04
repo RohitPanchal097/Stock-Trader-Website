@@ -1,8 +1,9 @@
 /* Testimonials Section Styling */
 .testimonialSection {
-  background-color: black;
+  background-color: #050505;
   padding: 60px 0;
-  /* min-height: 70vh; */
+  position: relative;
+  overflow: hidden;
 }
 
 .container {
@@ -15,32 +16,136 @@
   font-size: 3.5rem;
   font-weight: 700;
   text-align: center;
-  background: linear-gradient(90deg, #fff, #4ade80);
+  background: linear-gradient(90deg, #fff, #6aff41);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  text-shadow: 0 0 30px rgba(74, 222, 128, 0.3);
   margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+  padding-bottom: 20px;
+}
+
+.sectionTitle::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #6aff41, #4ade80);
+  border-radius: 2px;
 }
 
 /* Testimonial Card Styling */
 .testimonialCard {
-  background-color: #1e252e;
-  border-radius: 12px;
+  background-color: rgba(30, 37, 46, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
   overflow: hidden;
-  height: 280px;
+  height: auto;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-  transition: transform 0.3s ease;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(106, 255, 65, 0.1);
 }
 
 .testimonialCard:hover {
   transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(106, 255, 65, 0.15);
+  border-color: rgba(106, 255, 65, 0.3);
+}
+
+.testimonialContent {
+  padding: 24px;
+}
+
+.testimonialHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
 }
 
 .testimonialImage {
-  width: 100%;
-  height: 100%;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
   object-fit: cover;
+  margin-right: 16px;
+  border: 2px solid #6aff41;
+}
+
+.testimonialInfo {
+  flex: 1;
+}
+
+.testimonialName {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 4px 0;
+}
+
+.testimonialRole {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0 4px 0;
+}
+
+.testimonialRating {
+  color: #6aff41;
+  font-size: 1rem;
+}
+
+.testimonialText {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Premium Theme */
+.premiumTheme {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+}
+
+.premiumTheme .sectionTitle {
+  background: linear-gradient(90deg, #fff, #00b4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.premiumTheme .sectionTitle::after {
+  background: linear-gradient(90deg, #0066ff, #00b4ff);
+}
+
+.premiumTheme .testimonialCard {
+  border-color: rgba(0, 180, 255, 0.1);
+}
+
+.premiumTheme .testimonialCard:hover {
+  box-shadow: 0 15px 30px rgba(0, 180, 255, 0.15);
+  border-color: rgba(0, 180, 255, 0.3);
+}
+
+.premiumTheme .testimonialImage {
+  border-color: #00b4ff;
+}
+
+.premiumTheme .testimonialRating {
+  color: #00b4ff;
+}
+
+/* About Us Theme */
+.aboutUsTheme .testimonialCard {
+  border-color: rgba(106, 255, 65, 0.1);
+}
+
+.aboutUsTheme .testimonialCard:hover {
+  box-shadow: 0 15px 30px rgba(106, 255, 65, 0.15);
+  border-color: rgba(106, 255, 65, 0.3);
 }
 
 /* Swiper Customization */
@@ -51,67 +156,134 @@
 /* Navigation Arrows */
 .testimonialSwiper :global(.swiper-button-next),
 .testimonialSwiper :global(.swiper-button-prev) {
-  color: #4ade80;
-  background-color: rgba(30, 37, 46, 0.7);
-  width: 40px;
-  height: 40px;
+  color: #6aff41;
+  background-color: rgba(30, 37, 46, 0.9);
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: all 0.3s ease;
+  border: 2px solid rgba(106, 255, 65, 0.3);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.testimonialSwiper :global(.swiper-button-next:hover),
+.testimonialSwiper :global(.swiper-button-prev:hover) {
+  background-color: rgba(30, 37, 46, 1);
+  border-color: rgba(106, 255, 65, 0.8);
+}
+
+.premiumTheme .testimonialSwiper :global(.swiper-button-next),
+.premiumTheme .testimonialSwiper :global(.swiper-button-prev) {
+  color: #00b4ff;
+  border-color: rgba(0, 180, 255, 0.3);
+}
+
+.premiumTheme .testimonialSwiper :global(.swiper-button-next:hover),
+.premiumTheme .testimonialSwiper :global(.swiper-button-prev:hover) {
+  border-color: rgba(0, 180, 255, 0.8);
 }
 
 .testimonialSwiper :global(.swiper-button-next:after),
 .testimonialSwiper :global(.swiper-button-prev:after) {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: bold;
 }
 
 .testimonialSwiper :global(.swiper-button-next) {
-  right: 10px;
+  right: 20px;
 }
 
 .testimonialSwiper :global(.swiper-button-prev) {
-  left: 10px;
+  left: 20px;
 }
 
 /* Pagination Bullets */
 .testimonialSwiper :global(.swiper-pagination-bullet) {
   width: 10px;
   height: 10px;
-  background-color: #4ade80;
+  background-color: #6aff41;
   opacity: 0.5;
+}
+
+.premiumTheme .testimonialSwiper :global(.swiper-pagination-bullet) {
+  background-color: #00b4ff;
 }
 
 .testimonialSwiper :global(.swiper-pagination-bullet-active) {
   opacity: 1;
-  background-color: #4ade80;
 }
 
 /* Responsive Adjustments */
 @media (max-width: 768px) {
   .sectionTitle {
-    font-size: 1.75rem;
-    margin-top: 20px;
+    font-size: 2rem;
+    margin-bottom: 30px;
   }
-  
+
   .testimonialCard {
-    height: 240px;
+    height: auto;
+  }
+
+  .testimonialContent {
+    padding: 20px;
+  }
+
+  .testimonialImage {
+    width: 50px;
+    height: 50px;
+  }
+
+  .testimonialName {
+    font-size: 1rem;
+  }
+
+  .testimonialRole {
+    font-size: 0.85rem;
+  }
+
+  .testimonialText {
+    font-size: 0.95rem;
+  }
+
+  .testimonialSwiper :global(.swiper-button-next),
+  .testimonialSwiper :global(.swiper-button-prev) {
+    width: 36px;
+    height: 36px;
+  }
+
+  .testimonialSwiper :global(.swiper-button-next:after),
+  .testimonialSwiper :global(.swiper-button-prev:after) {
+    font-size: 16px;
+  }
+
+  .testimonialSwiper :global(.swiper-button-next) {
+    right: 10px;
+  }
+
+  .testimonialSwiper :global(.swiper-button-prev) {
+    left: 10px;
   }
 }
 
 @media (max-width: 480px) {
   .testimonialSection {
-    padding: 10px 0;
-    min-height: 50vh;
+    padding: 40px 0;
   }
-  
+
   .sectionTitle {
-    font-size: 1.5rem;
-    margin-bottom: 30px;
+    font-size: 1.75rem;
+    margin-bottom: 25px;
   }
-  
-  .testimonialCard {
-    height: 240px;
+
+  .testimonialContent {
+    padding: 16px;
+  }
+
+  .testimonialText {
+    font-size: 0.9rem;
   }
 }

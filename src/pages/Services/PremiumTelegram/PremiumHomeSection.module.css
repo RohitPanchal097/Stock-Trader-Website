@@ -4,8 +4,8 @@
   justify-content: space-between;
   padding: 1rem 5rem;
   /* padding-left: 18rem; */
-  /* background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%); */
-  background: transparent;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+  /* background: transparent; */
   position: relative;
   overflow: hidden;
 }

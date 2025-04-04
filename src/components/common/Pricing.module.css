@@ -3,8 +3,12 @@
   background: #000000;
   min-height: 80vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .cardsContainer {
@@ -16,6 +20,7 @@
   margin: 0 auto;
   padding: 2rem 0.5rem;
   flex-wrap: nowrap;
+  transition: all 0.3s ease;
 }
 
 .card {
@@ -172,74 +177,104 @@
   transform: scale(1.2);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 480px) {
   .container {
-    padding: 2rem 1rem;
-    overflow: hidden;
+    padding: 1rem 0.5rem;
   }
 
   .cardsContainer {
-    flex-direction: row;
-    justify-content: flex-start;
-    padding: 2rem 1rem;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    gap: 1.5rem;
-  }
-
-  .cardsContainer::-webkit-scrollbar {
-    display: none;
+    gap: 1rem;
+    padding: 1rem 0.5rem;
   }
 
   .card {
-    scroll-snap-align: center;
+    width: 280px;
+    min-width: 280px;
+    margin: 0 0.25rem;
+  }
+
+  .title {
+    font-size: 1.2rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+
+  .learnMoreBtn {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    padding: 2rem 1rem;
+  }
+
+  .cardsContainer {
+    gap: 1.5rem;
+    padding: 1.5rem 0.5rem;
+  }
+
+  .card {
     width: 300px;
     min-width: 300px;
     margin: 0 0.5rem;
   }
-
-  .card:nth-child(odd),
-  .card:nth-child(even) {
-    transform: none;
-  }
-
-  .card:nth-child(odd):hover,
-  .card:nth-child(even):hover {
-    transform: scale(1.05);
-  }
-
-  .cardsContainer::after {
-    content: "";
-    min-width: 1rem;
-  }
-
-  .paginationDots {
-    display: flex; /* Show dots only on mobile */
-  }
-
-  .cardsContainer {
-    scroll-behavior: smooth; /* Smooth scrolling */
-  }
-
-  /* Ensure container accounts for pagination dots */
-  .container {
-    padding-bottom: 4rem;
-    display: flex;
-    flex-direction: column;
-  }
 }
 
 @media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    padding: 3rem 1.5rem;
+  }
+
   .cardsContainer {
     gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .card {
     width: 240px;
     min-width: 240px;
+    margin: 1rem;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .container {
+    padding: 4rem 2rem;
+  }
+
+  .cardsContainer {
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 260px;
+    min-width: 260px;
+    margin: 1rem;
+  }
+}
+
+@media (min-width: 1441px) {
+  .container {
+    padding: 4rem 3rem;
+  }
+
+  .cardsContainer {
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1600px;
+  }
+
+  .card {
+    width: 280px;
+    min-width: 280px;
+    margin: 1.5rem;
   }
 }

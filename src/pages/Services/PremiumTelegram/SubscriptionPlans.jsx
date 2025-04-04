@@ -1,54 +1,61 @@
-import React from 'react'
-import styles from './SubscriptionPlans.module.css'
+import React from "react";
+import styles from "./SubscriptionPlans.module.css";
+import { RiVipCrownFill } from "react-icons/ri";
 
 const SubscriptionPlans = () => {
   return (
     <>
       <section className={styles.section}>
-        <h2 className={styles.title}>Simple, Transparent Pricing</h2>
+        <div className={styles.titleWrapper}>
+          <h2 className={styles.title}>
+            <span className={styles.iconWrapper}>
+              <RiVipCrownFill className={styles.titleIcon} />
+            </span>
+            <span className={styles.titleText}>Subscription Plans</span>
+          </h2>
+          <p className={styles.subtitle}>
+            Choose the perfect plan for your trading journey
+          </p>
+        </div>
         <div className={styles.plansContainer}>
-          {/* Starter Plan */}
+          {/* 1 Month Plan */}
           <div className={styles.planCard}>
-            <h3>Starter plan</h3>
-            <div className={styles.price}>$29/month</div>
-            {/* <ul className={styles.featuresList}>
-              <li><span className={styles.checkIcon}>✓</span> 5 users</li>
-              <li><span className={styles.checkIcon}>✓</span> Basic AI analytics</li>
-              <li><span className={styles.checkIcon}>✓</span> 10 GB of storage</li>
-              <li><span className={styles.checkIcon}>✓</span> Access to all core features</li>
-            </ul> */}
-            <button className={styles.button}>Get started</button>
+            <div className={styles.discountBadge}>50% OFF</div>
+            <div className={styles.priceWrapper}>
+              <span className={styles.originalPrice}>₹8000</span>
+              <span className={styles.discountedPrice}>₹4000</span>
+            </div>
+            <h3 className={styles.duration}>FOR 1 MONTH</h3>
+            <button className={styles.button}>BUY NOW</button>
           </div>
 
-          {/* Growth Plan */}
+          {/* 3 Months Plan */}
           <div className={`${styles.planCard} ${styles.featured}`}>
-            <h3>Growth plan</h3>
-            <div className={styles.price}>$29/month</div>
-            {/* <ul className={styles.featuresList}>
-              <li><span className={styles.checkIcon}>✓</span> 25 users</li>
-              <li><span className={styles.checkIcon}>✓</span> Advanced AI analytics</li>
-              <li><span className={styles.checkIcon}>✓</span> 10 GB of storage</li>
-              <li><span className={styles.checkIcon}>✓</span> Enhanced security</li>
-            </ul> */}
-            <button className={`${styles.button} ${styles.featuredButton}`}>Get started</button>
+            <div className={styles.discountBadge}>75% OFF</div>
+            <div className={styles.priceWrapper}>
+              <span className={styles.originalPrice}>₹24000</span>
+              <span className={styles.discountedPrice}>₹6000</span>
+            </div>
+            <h3 className={styles.duration}>FOR 3 MONTHS</h3>
+            <button className={`${styles.button} ${styles.featuredButton}`}>
+              BUY NOW
+            </button>
           </div>
 
-          {/* Enterprise Plan */}
+          {/* 6 Months Plan */}
           <div className={styles.planCard}>
-            <h3>Enterprise plan</h3>
-            <div className={styles.price}>Contact sales</div>
-            {/* <ul className={styles.featuresList}>
-              <li><span className={styles.checkIcon}>✓</span> Unlimited users</li>
-              <li><span className={styles.checkIcon}>✓</span> Full AI analytics</li>
-              <li><span className={styles.checkIcon}>✓</span> Advanced security</li>
-              <li><span className={styles.checkIcon}>✓</span> 24/7 priority support</li>
-            </ul> */}
-            <button className={styles.button}>Contact us</button>
+            <div className={styles.discountBadge}>85% OFF</div>
+            <div className={styles.priceWrapper}>
+              <span className={styles.originalPrice}>₹48000</span>
+              <span className={styles.discountedPrice}>₹7500</span>
+            </div>
+            <h3 className={styles.duration}>FOR 6 MONTHS</h3>
+            <button className={styles.button}>BUY NOW</button>
           </div>
         </div>
       </section>
     </>
-  )
-}
+  );
+};
 
-export default SubscriptionPlans
+export default SubscriptionPlans;
