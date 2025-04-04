@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './MasterClassForm.module.css';
 import MasterClassImage from "../../assets/masterclassimage.webp";
+import masterclassimage from "../../assets/masterclassimage.png";
 
 const MasterClassForm = () => {
   return (
@@ -59,7 +60,7 @@ const MasterClassForm = () => {
       
       <div className={styles.imageSection}>
         <img 
-          src={MasterClassImage} 
+          src={masterclassimage} 
           alt="Trading Masterclass" 
           className={styles.marketingImage} 
         />
